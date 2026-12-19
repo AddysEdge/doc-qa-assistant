@@ -1,0 +1,32 @@
+# Dependencies (hundreds of MB; reinstalled with `npm ci`)
+node_modules/
+
+# Next.js and TypeScript build output
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Test output
+coverage/
+
+# Secrets: only the template is committed
+.env
+.env.*
+!.env.example
+
+# Private notes (the original brief, scratch work)
+notes/
+
+# Downloaded corpus pages (re-fetched by script from the manifest)
+data/raw/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Deployment: the instance's secrets, backups and corpus dumps never go in git
+deploy/app.env
+deploy/backups/
+*.dump

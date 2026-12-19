@@ -1,0 +1,19 @@
+# The public entry point (SPEC §7, §4.9). SITE_ADDRESS is the domain: Caddy gets and renews its
+# HTTPS certificate automatically. For a local check, SITE_ADDRESS=http://localhost serves HTTP.
+{$SITE_ADDRESS} {
+	encode zstd gzip
+
+	reverse_proxy app:3000 {
+		# The only client address the app trusts (CLIENT_IP_HEADER=x-client-ip): set here from the
+		# TCP peer, overwriting any value a client sent.
+		header_up X-Client-IP {remote_host}
+		# Answers stream as server-sent events: pass each event through at once.
+		flush_interval -1
+	}
+
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+}

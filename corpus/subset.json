@@ -1,0 +1,27 @@
+{
+  "version": "18",
+  "baseUrl": "https://www.postgresql.org/docs/18/",
+  "roots": [
+    "sql-syntax.html",
+    "ddl.html",
+    "dml.html",
+    "queries.html",
+    "datatype.html",
+    "functions.html",
+    "typeconv.html",
+    "indexes.html",
+    "textsearch.html",
+    "mvcc.html",
+    "performance-tips.html",
+    "parallel-query.html",
+    "runtime-config.html",
+    "client-authentication.html",
+    "user-manag.html",
+    "maintenance.html",
+    "backup.html",
+    "high-availability.html",
+    "monitoring.html",
+    "wal.html",
+    "sql-commands.html"
+  ]
+}

@@ -1,0 +1,45 @@
+name: Image
+
+# Builds the deployment images (Dockerfile: app and tools) for linux/amd64 on every PR and push to
+# main, to prove the Dockerfile works. Run by hand, it also builds linux/arm64 under QEMU. Nothing
+# is pushed: image publishing stays disabled until the images ship with the third-party notices
+# their contents require (THIRD_PARTY_NOTICES.md).
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: image-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      PLATFORMS: ${{ github.event_name == 'workflow_dispatch' && 'linux/amd64,linux/arm64' || 'linux/amd64' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-qemu-action@v4
+        if: github.event_name == 'workflow_dispatch'
+      - uses: docker/setup-buildx-action@v4
+      - name: app
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          target: app
+          platforms: ${{ env.PLATFORMS }}
+          build-args: BUILD_SHA=${{ github.sha }}
+          push: false
+      - name: tools
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          target: tools
+          platforms: ${{ env.PLATFORMS }}
+          build-args: BUILD_SHA=${{ github.sha }}
+          push: false

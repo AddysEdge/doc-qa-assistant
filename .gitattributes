@@ -1,0 +1,7 @@
+# Store and check out text files with LF line endings, even on Windows, so shell scripts,
+# SQL migration checksums and Docker builds behave the same on every machine.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.gif binary

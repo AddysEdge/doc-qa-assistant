@@ -1,0 +1,25 @@
+# Local development database only. Deployment gets its own config in Milestone 6.
+services:
+  db:
+    # Exact tag: pgvector 0.8.7 on PostgreSQL 18 (Debian trixie). Bump it deliberately.
+    image: pgvector/pgvector:0.8.7-pg18-trixie
+    environment:
+      POSTGRES_USER: docqa
+      POSTGRES_PASSWORD: docqa # dev-only; the deployed database gets a generated secret
+      POSTGRES_DB: docqa
+    ports:
+      - "5433:5432" # host port 5433, so it won't clash with another local Postgres on 5432
+    volumes:
+      # Named volume: lives on Docker's own disk, not in the checkout. Postgres 18 images keep
+      # data under /var/lib/postgresql/18/docker, so mount the parent directory.
+      - pgdata:/var/lib/postgresql
+      # Runs once, when the volume is empty: creates the docqa_test database.
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docqa -d docqa"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:

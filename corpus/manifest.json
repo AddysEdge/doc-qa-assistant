@@ -1,0 +1,1579 @@
+{
+  "version": "18",
+  "baseUrl": "https://www.postgresql.org/docs/18/",
+  "fetchedAt": "2026-10-18T03:31:04.974Z",
+  "pages": [
+    {
+      "page": "sql-syntax.html",
+      "sha256": "96d6d8a5882373e8e51c302c77c631db35e68fb20a9f996455287876242d4d1b"
+    },
+    {
+      "page": "sql-syntax-lexical.html",
+      "sha256": "4de2c93bd8840629edeeb7668c8635379b2a648b9dae807650e07700a3ebc9b7"
+    },
+    {
+      "page": "sql-expressions.html",
+      "sha256": "6e6ac699e6b0488a8125fc058d304ad5643bd072214553cf412bd0ac18661cd3"
+    },
+    {
+      "page": "sql-syntax-calling-funcs.html",
+      "sha256": "8d795f83c25a97a944a515b5d743909cd11ea0332625b99ff19631e4ff11ae70"
+    },
+    {
+      "page": "ddl.html",
+      "sha256": "1739e43a70d96942a6d005d3befda794b51fb82a7b04d0632241a7d45473b237"
+    },
+    {
+      "page": "ddl-basics.html",
+      "sha256": "36f5f4b50441c386fffc2cd40151cd86a96c1c3b37845fd502c615220c72c5a5"
+    },
+    {
+      "page": "ddl-default.html",
+      "sha256": "73feb0a5cb5c7db67e7411c26cca9e857ad0a91ef89b0df94524ddc6449c258c"
+    },
+    {
+      "page": "ddl-identity-columns.html",
+      "sha256": "a156fba9838aab3a4beaee9bbf2adfc62cb328e89cef39bd08ee690c2a4bea88"
+    },
+    {
+      "page": "ddl-generated-columns.html",
+      "sha256": "179b3523560b7466e4b984009ef9afa01f6eba6ad114124b14ee474ddd6671ec"
+    },
+    {
+      "page": "ddl-constraints.html",
+      "sha256": "b6817620ed5a8e5221064c622a8a099dcaf6f176f6d5744847a99f956e74aa8f"
+    },
+    {
+      "page": "ddl-system-columns.html",
+      "sha256": "6be9ef80717bbff2dbd864f589a1e83b9464e36e5389d5d7e8b2ca03343b525d"
+    },
+    {
+      "page": "ddl-alter.html",
+      "sha256": "aa5f2fc2e04680b7566df214e73df122593b90ebbb9304dadf7bf04e11c39b16"
+    },
+    {
+      "page": "ddl-priv.html",
+      "sha256": "a8f598960170d1b8c97ddae8172532b5f5dff39342ec820015584b7e6b9f202b"
+    },
+    {
+      "page": "ddl-rowsecurity.html",
+      "sha256": "4db5a37f7a0486e7a8700727ee7536acdd83cad31572184e025442660729d5c9"
+    },
+    {
+      "page": "ddl-schemas.html",
+      "sha256": "c08a1d5d53e4cb0008497817b446f2e1ae95f8e615a82333a0c9d832dca678fb"
+    },
+    {
+      "page": "ddl-inherit.html",
+      "sha256": "3d8339d86e15398ba103e912e2da1480698c2af9abb1a88f2c9549289c8ba1ca"
+    },
+    {
+      "page": "ddl-partitioning.html",
+      "sha256": "13ca07f3db1181eab549484825951d04babd73dab124c9e26bf171e6ec749dd7"
+    },
+    {
+      "page": "ddl-foreign-data.html",
+      "sha256": "1181ec04d48cf3653e6c002271b93388c7cf706015a80038075626b5f754692e"
+    },
+    {
+      "page": "ddl-others.html",
+      "sha256": "4f203151521505741146d8dfdf99bb5c86e21ebbc1a12bc18a3b64149757342b"
+    },
+    {
+      "page": "ddl-depend.html",
+      "sha256": "e75ec0521c40915dd1b73692f5e2d829e46289f495e6f0dc034fe36f3ac83603"
+    },
+    {
+      "page": "dml.html",
+      "sha256": "d627690aeaa6a59dcfe3361290b6d0e38110e39bdaadccdc6158335ba3991819"
+    },
+    {
+      "page": "dml-insert.html",
+      "sha256": "df634757b3a9e855200c49ed7018b54d961a4bf4c394f7271b7f4d62a2f27893"
+    },
+    {
+      "page": "dml-update.html",
+      "sha256": "04416994cb680bf71f58aba941951fddd6c3989e3856c8af64d833ad74ee8d54"
+    },
+    {
+      "page": "dml-delete.html",
+      "sha256": "d7010688f82f4ea565a75227a9d772f57e68c14c7cc6a00aa220f3115fe1247b"
+    },
+    {
+      "page": "dml-returning.html",
+      "sha256": "28db0b32646ad767d24e8db9801f4f4417c8928610d14941a847a6ec230fc46c"
+    },
+    {
+      "page": "queries.html",
+      "sha256": "1d77571e20b6b1709e7841ca4f7005ef569a85b76dfa70fd8e2e052e4926b5ad"
+    },
+    {
+      "page": "queries-overview.html",
+      "sha256": "5caa0b392d44e129b7acf276212b5831e3114974389d04f559091ecd1960c0f4"
+    },
+    {
+      "page": "queries-table-expressions.html",
+      "sha256": "7874f2fa237c117e05361a1b6ef803e7a70a14a89c210d48418ed6632ae65e69"
+    },
+    {
+      "page": "queries-select-lists.html",
+      "sha256": "2368c64c8afa245d02f6f9d5b9b59bb3b4d2504a5eadf92efd15b3d70f9df93e"
+    },
+    {
+      "page": "queries-union.html",
+      "sha256": "04baa1da5ca6017edb6858fa297890e86848f39e415cdb946b2d4f3d9ad0e84c"
+    },
+    {
+      "page": "queries-order.html",
+      "sha256": "4aee07c866c00cc483d767290fb581c9f9291aec0381e5e6493c543b2ccd6a6b"
+    },
+    {
+      "page": "queries-limit.html",
+      "sha256": "1baf1b2c720f1c1140801cac663aacb20cd366bccbba754d406a4a3785b03c15"
+    },
+    {
+      "page": "queries-values.html",
+      "sha256": "fa82f8ba994f32abe9f9f4d5fb4e8244adc99b1d226e0b697c7e077fec9df308"
+    },
+    {
+      "page": "queries-with.html",
+      "sha256": "f5c4637deacbc8b48fab2084e07b9152240ea7e2bd7f8f19cfe7888662084a3c"
+    },
+    {
+      "page": "datatype.html",
+      "sha256": "b0606bee3e412f457a0e60e5c0c397321bacced091486403cdadaaf63ed1c594"
+    },
+    {
+      "page": "datatype-numeric.html",
+      "sha256": "8c5a64431dab8a35d7d2430d814e1de6fe33e312be55f27cc9a7137ef3b7a50d"
+    },
+    {
+      "page": "datatype-money.html",
+      "sha256": "e26a8da26360f1ce2ab993e8e7577aa68af425f273615fbaab3c1733857eaa41"
+    },
+    {
+      "page": "datatype-character.html",
+      "sha256": "4db2deb8fe47325ff3306abdb4d26b44f700443c922ca6c94102aa6806475eb6"
+    },
+    {
+      "page": "datatype-binary.html",
+      "sha256": "c9bf81606a207ec2c0139b4f4c4e4d65d67af972896e622ad800192ca6d6da0b"
+    },
+    {
+      "page": "datatype-datetime.html",
+      "sha256": "77ae5d4678ec6ce98cc20ebda553d78a11b3057eded6521ba6b3dad1471f2d32"
+    },
+    {
+      "page": "datatype-boolean.html",
+      "sha256": "47b17fc59c8da8a8bcaf1944cda63325ffba1b09d58e007f5845fb078912a24c"
+    },
+    {
+      "page": "datatype-enum.html",
+      "sha256": "8448b81bdcd9833616dd80fdc64d0e775d30b98756c567b752daa38cdbde8e0b"
+    },
+    {
+      "page": "datatype-geometric.html",
+      "sha256": "1484b281396804948f87d7f0b85c69d7927e157991e2445cc4337518a5b863c6"
+    },
+    {
+      "page": "datatype-net-types.html",
+      "sha256": "98b3cbb3c57a99792015710bce7ba46539a07d9390c7029897a990d33e00a165"
+    },
+    {
+      "page": "datatype-bit.html",
+      "sha256": "8f516972f82142d90c98c4a13baec6b05ee33e08d71bcea48903c6950d1df7e3"
+    },
+    {
+      "page": "datatype-textsearch.html",
+      "sha256": "0181d49791c66f0da65d030c331125997f39e9072abaf52e82441a24f5a06094"
+    },
+    {
+      "page": "datatype-uuid.html",
+      "sha256": "70bfb9b626f67e81f02975f6abfa6ef91f73c5482ee923431c968418875c42e5"
+    },
+    {
+      "page": "datatype-xml.html",
+      "sha256": "e6fc53c94c376be80af90a6d77b27d7b3bccc500e4e4f09f00ebee418bcbbc56"
+    },
+    {
+      "page": "datatype-json.html",
+      "sha256": "068075e3f4e6014923f87bdec7857fc8f55a7f1f66976c4f40b09c2fba03c07a"
+    },
+    {
+      "page": "arrays.html",
+      "sha256": "9275580708ccc74f8ed1d9afa7befce98a3b58811a534e4a926532beb83c3208"
+    },
+    {
+      "page": "rowtypes.html",
+      "sha256": "1b50d14158b56d4994de0678a7c7ea91ffd2e83053494d5529620479a4be37ee"
+    },
+    {
+      "page": "rangetypes.html",
+      "sha256": "8e23cee4179543e26c6a6a983faae4f6b8b091c4a0cd6b198aa5b2336c3e025e"
+    },
+    {
+      "page": "domains.html",
+      "sha256": "b42b3f478db8b19e55618350ad3b012fe3fb5ab4203eba37e4153a4096aa7c95"
+    },
+    {
+      "page": "datatype-oid.html",
+      "sha256": "c53a145c4470e66d9aaf519e5cce6b9cf3e8d2baa1decb514a68f7b32ce87aac"
+    },
+    {
+      "page": "datatype-pg-lsn.html",
+      "sha256": "99037da963b72de5ca879950f63035dda85a1a1e70a2961afab9b452431ba95b"
+    },
+    {
+      "page": "datatype-pseudo.html",
+      "sha256": "d5afee7d283bf29caccfb1e4fb9e004154f8717adac331bef19439fa06cdfdf8"
+    },
+    {
+      "page": "functions.html",
+      "sha256": "375319bd89d6afd7aefdb2b1087107c5a2ffc87e2abc9ad405ede06dd35707ac"
+    },
+    {
+      "page": "functions-logical.html",
+      "sha256": "c3a74c22944dd46b6603312af6c6480302a067111f38153a58a0d0f1289d05be"
+    },
+    {
+      "page": "functions-comparison.html",
+      "sha256": "0a20dbb9fe391edc679464e22b39050c5b2c799ba08eeec65b637a40a506f26f"
+    },
+    {
+      "page": "functions-math.html",
+      "sha256": "2790eff3253bdf018a3de9732cd58e8a33988ce3440d1d0cc891a0a21acc0a69"
+    },
+    {
+      "page": "functions-string.html",
+      "sha256": "27647d44663246881b97e34f1a6af49f71528e9515ee3810b488ecb97903db49"
+    },
+    {
+      "page": "functions-binarystring.html",
+      "sha256": "5aed3d66cd0242797181e341a5d1b00d127cfd19e4c316d0db127dc5c14a6009"
+    },
+    {
+      "page": "functions-bitstring.html",
+      "sha256": "fc4c9fb00d16fffc48a107490c829999fecd2d45c94f9a41ba3e5f1b49313d32"
+    },
+    {
+      "page": "functions-matching.html",
+      "sha256": "175a82202b5f239afcd64ba0c74bbbff7e866ad0f0392fc9ba42f6690bb637b8"
+    },
+    {
+      "page": "functions-formatting.html",
+      "sha256": "04240baa5c95c1624591a447ae483f34870226137c0f0718149053423cad411e"
+    },
+    {
+      "page": "functions-datetime.html",
+      "sha256": "6c8719a3fd41e72503a71a895deffe346c1724c55ef6ca77938e41115cb69e2f"
+    },
+    {
+      "page": "functions-enum.html",
+      "sha256": "739832e801b6d87f4e698543f82adb0392e84bcaf873ec727b5360064fb65849"
+    },
+    {
+      "page": "functions-geometry.html",
+      "sha256": "2270268b35dcfe7d7e7a1af841fc9d9c4d57782f60ca49b6f009b574cf722568"
+    },
+    {
+      "page": "functions-net.html",
+      "sha256": "58b615acf8d8a1ec6c534da30a8fee69fcf874dc8eda2abfea05f84ea28df91f"
+    },
+    {
+      "page": "functions-textsearch.html",
+      "sha256": "31b6bcd082cb17a7a5cbd6917eee8ee7fa9c7446180dbd0f153bc1045c58947b"
+    },
+    {
+      "page": "functions-uuid.html",
+      "sha256": "728d65e90ac610bbb94468cce6505779b2297d24911c707c83ce9e30ec9f91c4"
+    },
+    {
+      "page": "functions-xml.html",
+      "sha256": "60e3d60f81f4c882877f5e72e544d1008f4588747c8de031e76910769ddefd0e"
+    },
+    {
+      "page": "functions-json.html",
+      "sha256": "49fca456b53a2e5d051f6aa3e29c6e49f88bf4f026c7031ad3a0bb7b554d1804"
+    },
+    {
+      "page": "functions-sequence.html",
+      "sha256": "e83eaf0d58706523a27c62a48326bfec5031409f7571bacd2760beb1962c48f1"
+    },
+    {
+      "page": "functions-conditional.html",
+      "sha256": "5169bc2d2a6ed0dc2c07b93a284ab1610baab730a5fe06e9bc0f96657f90ca55"
+    },
+    {
+      "page": "functions-array.html",
+      "sha256": "d1e1507d71d1251d8abd50bcda142d68460c33783fd6f89dd20e8607d68d4e7b"
+    },
+    {
+      "page": "functions-range.html",
+      "sha256": "c14d764d7ca030bd29fa0a9c14d651bb85a7997a3a1785a9482b95bb4b0fe3ed"
+    },
+    {
+      "page": "functions-aggregate.html",
+      "sha256": "3457a83ad63a3d2df29cbd55812cf1cae01a506723c81af822fd662311a9ae92"
+    },
+    {
+      "page": "functions-window.html",
+      "sha256": "87653e033e6ec78795db2dde092d43fa714a931be2356890c14e7303cfa9a6a2"
+    },
+    {
+      "page": "functions-merge-support.html",
+      "sha256": "de312780e2b97b506f13e7e28d3e3e2a1bcbea474ec0189627e327a98e23397c"
+    },
+    {
+      "page": "functions-subquery.html",
+      "sha256": "942cbbc83de5f727f51b0b0f102d22681dcad7ea2189eb579f2da95cc73889ed"
+    },
+    {
+      "page": "functions-comparisons.html",
+      "sha256": "f657826543f5fe144648dec228378e87b25dd39ef17a047aa526f9e8af306e38"
+    },
+    {
+      "page": "functions-srf.html",
+      "sha256": "b9a31cd638d42209b17470eed85ff6eaa19993675293eb9ae807515acdf86e4b"
+    },
+    {
+      "page": "functions-info.html",
+      "sha256": "a038ec69bb23960bd4c0a90cb9a05d057d342b19dd8eb7a1a576346572673bf4"
+    },
+    {
+      "page": "functions-admin.html",
+      "sha256": "562947225b2332b26fb570401a21d4ef62c54574d0995efd76f521860b704440"
+    },
+    {
+      "page": "functions-trigger.html",
+      "sha256": "9dc1393a4c4115cc7726e5538ffcddb6bf5e1a9ebae3dcbb2d6b9de172389db7"
+    },
+    {
+      "page": "functions-event-triggers.html",
+      "sha256": "eba3d88dd54040894e209dd1c3eb707644aecdb0058fbd6cc5e7be41f330ff09"
+    },
+    {
+      "page": "functions-statistics.html",
+      "sha256": "73d89f389e13f62a7cc3fad91fd6379e6d9b0b80f22d41b6441bbc5e5b457532"
+    },
+    {
+      "page": "typeconv.html",
+      "sha256": "a073b33036730c7347b82834679f0b3ab59eed52a1acf6e1a49a3d9bca000929"
+    },
+    {
+      "page": "typeconv-overview.html",
+      "sha256": "3b55ef41e6fc0eb36a66c66b3d173806ae9caac62ec81dc3f1500935e65fc7f3"
+    },
+    {
+      "page": "typeconv-oper.html",
+      "sha256": "a5eba36245ab1ede1be7d03b58b26ff6ebbadf3eaca0f363a0af29a866e6a8a6"
+    },
+    {
+      "page": "typeconv-func.html",
+      "sha256": "9d524ef43c6446e1f587061e24e1f063aa14e64c7efbb49e395e7ef4e0b5739a"
+    },
+    {
+      "page": "typeconv-query.html",
+      "sha256": "66d86a1e13f07e3636e957a1f381a3e65eb3b237dbd7f36f026967315b2429a5"
+    },
+    {
+      "page": "typeconv-union-case.html",
+      "sha256": "07469655d80ee288c2fc6bd3ce0bc0a0a7faed57277a7a045f2217f5c4d9f919"
+    },
+    {
+      "page": "typeconv-select.html",
+      "sha256": "6786b20f7fa296d6184420c674edc3896b6409dc94c25bf3abb501ebf7739d3d"
+    },
+    {
+      "page": "indexes.html",
+      "sha256": "4b13c4644819be5f611a6432e83a9873402e280cfe36b3af61dbcf6a7a1fb44b"
+    },
+    {
+      "page": "indexes-intro.html",
+      "sha256": "35c050779d53ca242cb98e250431036f6378c5649787f1df6db675f827d792cc"
+    },
+    {
+      "page": "indexes-types.html",
+      "sha256": "47c1598b89db085918a6484b7ff847b9cb4f626b69f2ad2646c0d3d5ed36f09b"
+    },
+    {
+      "page": "indexes-multicolumn.html",
+      "sha256": "6303f155b9fa3eea156b4ded01d1542545e2f4512ce0e01d3877d5c717ef658e"
+    },
+    {
+      "page": "indexes-ordering.html",
+      "sha256": "731c6733de187cd95a5838f50e5f9bbcd0c67313921a0acb2c44a4894399d2e7"
+    },
+    {
+      "page": "indexes-bitmap-scans.html",
+      "sha256": "8a87c4ed5860015185807f4b4ceba96f9bbea7375c2e4a3829200ccf226fc32c"
+    },
+    {
+      "page": "indexes-unique.html",
+      "sha256": "a67e6298e340961895544b23418e95e364c131792238bdc4b83fcf99b8416f01"
+    },
+    {
+      "page": "indexes-expressional.html",
+      "sha256": "9946fb026984d0b5402cd3b054f6a2691c776d1137fa37f3a4de6a7d3e3ef474"
+    },
+    {
+      "page": "indexes-partial.html",
+      "sha256": "08c0c3387f2e37a178263c53b026d62a86c1a0d8164faeb4a6d86fa7e32fa50e"
+    },
+    {
+      "page": "indexes-index-only-scans.html",
+      "sha256": "03000e071ab8693a014ae670769456d60077ab7b2805581e8aeb7df4f5ff0bdf"
+    },
+    {
+      "page": "indexes-opclass.html",
+      "sha256": "d37efb1cdf7cd42798c14aeb60b624f0e0d512c504a7935e63fc404f78b820ba"
+    },
+    {
+      "page": "indexes-collations.html",
+      "sha256": "0238541f53c14cbc4c1fe937254bd848b48413a3c8f5f468fb8c069e5f5ce7cc"
+    },
+    {
+      "page": "indexes-examine.html",
+      "sha256": "335551ef15313d976a1de5b9555d5da0e270798118550418277a86061eb385ed"
+    },
+    {
+      "page": "textsearch.html",
+      "sha256": "cbf68516dc9e811e03ec7751db2007d1b60d301ee040450514fa50c5bc0ed25f"
+    },
+    {
+      "page": "textsearch-intro.html",
+      "sha256": "c84af6bea5b9722cefbc6738eeeb281fd99104cad38aecff659656848ef7d076"
+    },
+    {
+      "page": "textsearch-tables.html",
+      "sha256": "27870b0fb64e5eba7f143acf54c82e7836adcf3784d04ddabdc63ce71f57b0d2"
+    },
+    {
+      "page": "textsearch-controls.html",
+      "sha256": "d8c9b95b0cefd94142f43e6d892f2a06fa5c18477987d8cd4919eeca02fa54e7"
+    },
+    {
+      "page": "textsearch-features.html",
+      "sha256": "628378e10f9e8b4e7ec572f5af110fc9cb5efbc15a11360dac1738285f984294"
+    },
+    {
+      "page": "textsearch-parsers.html",
+      "sha256": "0387e0995f0e2bad0b47269a44fc9cc6a426bf23980828add7a77acf73ad66a0"
+    },
+    {
+      "page": "textsearch-dictionaries.html",
+      "sha256": "3b12bd5e456d241477b38c693fdaf35d0e6f835bc7b70b22cbb00e2af3dbb3a5"
+    },
+    {
+      "page": "textsearch-configuration.html",
+      "sha256": "4d17188172b0893c626b99ca88d0a1e54d955fa0bcd389cb8ab4337a3b6dcc4e"
+    },
+    {
+      "page": "textsearch-debugging.html",
+      "sha256": "cde342732ee256abc099c462dcf3c3946eb9c097438e84f19764a05f29be39c8"
+    },
+    {
+      "page": "textsearch-indexes.html",
+      "sha256": "82fed0aa129c37df5ff4ebd4437774f52176acf8462e2deb30f4f5ef1cba8249"
+    },
+    {
+      "page": "textsearch-psql.html",
+      "sha256": "aaf122996bc46dbf4a1e050dd25834061f804a94c7cdbe6be451c93b3c666065"
+    },
+    {
+      "page": "textsearch-limitations.html",
+      "sha256": "8223d7f090fbeba2872c2ed9d14ae96d62584d71dafd25360f7e90807c62ad8f"
+    },
+    {
+      "page": "mvcc.html",
+      "sha256": "f7d5d492be9671bb986c560207138c24d06caef8dac106ac25f9e71db3e49015"
+    },
+    {
+      "page": "mvcc-intro.html",
+      "sha256": "0c1d0e565ae31679e1ecfef56fe58364f917f4df20a867a7ca3640477f830f09"
+    },
+    {
+      "page": "transaction-iso.html",
+      "sha256": "f5b8d0fef09657a16269d4b38ce3a9228e86f9e07c4b2117d0343c187c07f83b"
+    },
+    {
+      "page": "explicit-locking.html",
+      "sha256": "d6cb4c5f55bb47c543b0a58c48ffaecf47f5beb65d6939b5701d385b621e831e"
+    },
+    {
+      "page": "applevel-consistency.html",
+      "sha256": "de5f4401ba14947dd9953ba0ab1e4a0e5c56325e681e112bd7530764571b7be8"
+    },
+    {
+      "page": "mvcc-serialization-failure-handling.html",
+      "sha256": "2d2b073ddafcf942785aafbc621e73ce3a8866cb1597fad3e8c6b42c9eb472de"
+    },
+    {
+      "page": "mvcc-caveats.html",
+      "sha256": "a91128b585ae4b8ee5184ac9f6f70a2a124e6be75e15cca8c1ba61bd1fce2eb2"
+    },
+    {
+      "page": "locking-indexes.html",
+      "sha256": "d71c717acc360e07402a6eb9b0f3a2bfef48722ac7aaf351b8be7b4a165d9612"
+    },
+    {
+      "page": "performance-tips.html",
+      "sha256": "51fb1481f4b44fe87ad2fe0c6906c52bc8e068453bc061286ece0547b53851d8"
+    },
+    {
+      "page": "using-explain.html",
+      "sha256": "4cf0730875397f8a5205992fda31dad56b8e029a6c4e88cddbb3229fe4183f34"
+    },
+    {
+      "page": "planner-stats.html",
+      "sha256": "08fb8afd79cb79a951fd0831f34283dd69e06fb77264e407858069cda130cd6b"
+    },
+    {
+      "page": "explicit-joins.html",
+      "sha256": "be1a4000114b646f53087c147634f1f1dd54f3e5ba22fef0854ba32fbb618cb0"
+    },
+    {
+      "page": "populate.html",
+      "sha256": "c5fffdc73c9490ca19215c126feaf8ebb9531a04f42f1731c69d5feda0ed7b48"
+    },
+    {
+      "page": "non-durability.html",
+      "sha256": "24d57623ceb7a364ae73a239f45094a18d7b87f5e5cbf8bc304e05691776e29f"
+    },
+    {
+      "page": "parallel-query.html",
+      "sha256": "c7ce097756309fd792eb6562fee24b5eff23fdc5ae7dd0c313d97d384e5b3fb3"
+    },
+    {
+      "page": "how-parallel-query-works.html",
+      "sha256": "9c602d63fa90826f7a88b64922466a18d3262138e2bc58c498ade19bcb7be6a5"
+    },
+    {
+      "page": "when-can-parallel-query-be-used.html",
+      "sha256": "75d0c6980e79bbdb30a074a39c43edf8c5398513a0746d23a576282577503d17"
+    },
+    {
+      "page": "parallel-plans.html",
+      "sha256": "3e285925cce1db3ab820da4c8f2f143b49cca611761e2fb7eeb53729f4aa74bf"
+    },
+    {
+      "page": "parallel-safety.html",
+      "sha256": "022c3db26ed0d16b0f9d161cb3e90ff7794f331fa4159d6fd498824d8a3165b4"
+    },
+    {
+      "page": "runtime-config.html",
+      "sha256": "e3459b0a75953d4514694688d984c6f46952c7cb5d3ea0354ccf40d8c0ddfeb0"
+    },
+    {
+      "page": "config-setting.html",
+      "sha256": "3ceea2c4e1bd6ef038af23859ba933b7931ea7cb2ca673b6612a314ce16929bf"
+    },
+    {
+      "page": "runtime-config-file-locations.html",
+      "sha256": "ea9ce75e77315e2bd8d8ca0bfcda7a75778f6840d33862c97531ec89da43263c"
+    },
+    {
+      "page": "runtime-config-connection.html",
+      "sha256": "2407bc46eefa2e18471598a9a54af6ed83cbb9e38bd3c82b93d6bda0e54a7e58"
+    },
+    {
+      "page": "runtime-config-resource.html",
+      "sha256": "d85c9f4797f8dc0a3026c639022432f0e170b08228535ec146ac2dffad0e8a69"
+    },
+    {
+      "page": "runtime-config-wal.html",
+      "sha256": "129d4f917a30ae2ff8484dfa3759c484885ae5feee9c10c1c5f978e878ec4e57"
+    },
+    {
+      "page": "runtime-config-replication.html",
+      "sha256": "158989c704d3c08c00db60106407469ebdc28cd0242c7303df0544f308b2eee0"
+    },
+    {
+      "page": "runtime-config-query.html",
+      "sha256": "368ae1aeb28f5d88a0b5330bda88e9e2982f0499e0f9cf6c2df22ce479c4b4e8"
+    },
+    {
+      "page": "runtime-config-logging.html",
+      "sha256": "755650dba17d6f62e9bba1a1162b19ede7c09ae845e76dcf63b582316d4468e2"
+    },
+    {
+      "page": "runtime-config-statistics.html",
+      "sha256": "e2a5db2f5013f586ef285d44b989fb644f285166785e3217db85d980e38a7eaa"
+    },
+    {
+      "page": "runtime-config-vacuum.html",
+      "sha256": "74672e5d86e0e33eebfa4ffdaaf791db2ed93a8588730e0d2ddcb58edf379194"
+    },
+    {
+      "page": "runtime-config-client.html",
+      "sha256": "54fea916a97f963b918359f572db6e383bbb2b076bfef934d7ced4901fcfba4a"
+    },
+    {
+      "page": "runtime-config-locks.html",
+      "sha256": "8329122d3001c472d79a94cd3101337be022fbb76dfae399f1271a78e35766b5"
+    },
+    {
+      "page": "runtime-config-compatible.html",
+      "sha256": "d16635bcae71a66d97d75205d6ae5c31516fdb9c25223a45d0fae03ab4afc589"
+    },
+    {
+      "page": "runtime-config-error-handling.html",
+      "sha256": "c33133788252275dde176cdf2a2f235bc29b19886d70a2b25beaf52dbf72aebb"
+    },
+    {
+      "page": "runtime-config-preset.html",
+      "sha256": "343c1b6f427269cdaf77501e6dd6346b4b5eff2d7ef9f5a704286432563c1900"
+    },
+    {
+      "page": "runtime-config-custom.html",
+      "sha256": "186bbd7f8292ebf310adfa99a365afb881927e021a8d83fc6b3e2490f8458bbc"
+    },
+    {
+      "page": "runtime-config-developer.html",
+      "sha256": "fd54bac3bebce7c8767ab368856018571b961635fcad087a77dcc2d18209ea07"
+    },
+    {
+      "page": "runtime-config-short.html",
+      "sha256": "459cd5dd6420f4532ef32516728f958ab3e8b6f31fbc170d23a8806b3178ff91"
+    },
+    {
+      "page": "client-authentication.html",
+      "sha256": "a524496a306516da9f9fe3acde382c062b0da9a7d27ce7ddbf059a6e3fe84d4b"
+    },
+    {
+      "page": "auth-pg-hba-conf.html",
+      "sha256": "fce7f4488073e5d1b164aabc44c92c864f85a63471b8949166cd27312de734c6"
+    },
+    {
+      "page": "auth-username-maps.html",
+      "sha256": "38cdb3f91610fee299346178d182843053440b777ed22c89c2637f204468dbf9"
+    },
+    {
+      "page": "auth-methods.html",
+      "sha256": "7db7887670183eacc1d54bca76b87f26e2ceb5d521fc4e53efb9eba42b5b56c3"
+    },
+    {
+      "page": "auth-trust.html",
+      "sha256": "cf7b06a76c326619399bc747c5029bb0055231c3bffc2ca5f5864c817ef1de25"
+    },
+    {
+      "page": "auth-password.html",
+      "sha256": "855650688d62ca68a33d2a0613c17d4eeaf39e68656c261fe1c2bc3d237f488f"
+    },
+    {
+      "page": "gssapi-auth.html",
+      "sha256": "656cbc92eb008bfe9bce1ec9cf2bd75b6d5a50b756408dd8a89236e906c8ea80"
+    },
+    {
+      "page": "sspi-auth.html",
+      "sha256": "6dd5ada596cf40a03e3d9a5c257f56a84d479b203737289b5000388d7e35ed93"
+    },
+    {
+      "page": "auth-ident.html",
+      "sha256": "43a55244e95a7c774621142210f4a5f97552631d9fe1594fd42ebfa50fb11a13"
+    },
+    {
+      "page": "auth-peer.html",
+      "sha256": "2dc712d92ad6f1b73dfdaebc4e2917c98efba5c3aad97baa3feb51ed3bf890c0"
+    },
+    {
+      "page": "auth-ldap.html",
+      "sha256": "6f684a851fb6ed98b7c1d3ea2885e6d8160addbda0fd5e542eebb0d90680c77f"
+    },
+    {
+      "page": "auth-radius.html",
+      "sha256": "d21a44a048daa475dace10837cc25f132102108a2395a263767088c9bf7d620e"
+    },
+    {
+      "page": "auth-cert.html",
+      "sha256": "10d3bc14d35eac7791f04be3c4d124ec014549ef39de1ae0ffa447feb5f6e4cc"
+    },
+    {
+      "page": "auth-pam.html",
+      "sha256": "35ad52b9e8b38e9eff1bd41f8b365b06dd19fc26e9260a2b0d91892f93be8267"
+    },
+    {
+      "page": "auth-bsd.html",
+      "sha256": "4fb936412822bd8a216386dc94e608065fca632beafc6b1bb29bee676ac81076"
+    },
+    {
+      "page": "auth-oauth.html",
+      "sha256": "e33191087335c41a18ce64b6e0985f69aa5f80488f46c11f617dbf5e2a74170f"
+    },
+    {
+      "page": "client-authentication-problems.html",
+      "sha256": "72bddd60db62586e8e130207705920e89cb54314bde89d48b6fd813a2e550395"
+    },
+    {
+      "page": "user-manag.html",
+      "sha256": "c638f1bdb3587db170617f9a1866d950d782848b72ed7b8bc020161f85c4ee6f"
+    },
+    {
+      "page": "database-roles.html",
+      "sha256": "50946ef6ccc62ae9f00a72c754377dad749d2f4e763718b5d99eee89d13246a8"
+    },
+    {
+      "page": "role-attributes.html",
+      "sha256": "aaa30ce2b4f7275498be9ad2d3b576ccbc5d282b7376578c2c0aed4109f59fb1"
+    },
+    {
+      "page": "role-membership.html",
+      "sha256": "f02970c7f56d50d305ace828a35eadd2170cd5e6f3410aa60bd4fb1f34099ea6"
+    },
+    {
+      "page": "role-removal.html",
+      "sha256": "8ecf07c5cd48e87654eae114d746fd303266da556546f94e206da75c6cb994e2"
+    },
+    {
+      "page": "predefined-roles.html",
+      "sha256": "ef333c3616d4e823a2be2d8facddd516ad2a2c9ac7e1680e30d2de5bc75dbfa3"
+    },
+    {
+      "page": "perm-functions.html",
+      "sha256": "d17bd5e98c97320ba786dec1dbc3941bd14a32466ffde286b63671ea39bc57d3"
+    },
+    {
+      "page": "maintenance.html",
+      "sha256": "770099bc208ae28f2f825209263481433b5801f1e0b09831d25d3c93d2c7a0a8"
+    },
+    {
+      "page": "routine-vacuuming.html",
+      "sha256": "6c44e5e0ce470e6a03e956efc959c1448297bce45cfadf8b8bec4f4ec51834c3"
+    },
+    {
+      "page": "routine-reindex.html",
+      "sha256": "bda09008ddfa20c124c99448ff2e855e7870baf6e4d3f4cbe10c372e9e9e60c1"
+    },
+    {
+      "page": "logfile-maintenance.html",
+      "sha256": "881dc574a74d0e13cebdebafca4c3af86b6ff9818f1ff82709eb70863edbd1dd"
+    },
+    {
+      "page": "backup.html",
+      "sha256": "a5891d1a9acb1d314f1e418be570643380499726d32502c50236f378cf8329d7"
+    },
+    {
+      "page": "backup-dump.html",
+      "sha256": "8c9f5424c28fed7c32a166ed5af918445d5a063f8068b50ef03275b292f5b18f"
+    },
+    {
+      "page": "backup-file.html",
+      "sha256": "fcf8b7824545e2f893ad620811c4a434c5b49e100b3f4e00f09a5f8a7e46346f"
+    },
+    {
+      "page": "continuous-archiving.html",
+      "sha256": "3ae8c02efa8c68f466e305b1a9d068ef5d8e111e23c3a92195a27d631e80e080"
+    },
+    {
+      "page": "high-availability.html",
+      "sha256": "fd01bd8531ac092653813a47106110fce1cd043dfc02cdaa30b472ef04e24af3"
+    },
+    {
+      "page": "different-replication-solutions.html",
+      "sha256": "d99042356465de951a6715c1db4e873bfb103bd74b4bb4973683bbf59966d0f5"
+    },
+    {
+      "page": "warm-standby.html",
+      "sha256": "39ee0f323f1c0ae87702273571a1c9cff72b787aee9dfda96519af4a12b59e36"
+    },
+    {
+      "page": "warm-standby-failover.html",
+      "sha256": "93e2eba077dfd1de2413d91bfa97c5208eaf80e00f565bf435a3e16d191f20ee"
+    },
+    {
+      "page": "hot-standby.html",
+      "sha256": "277196a73d15211538c19dfcfe8cde241c8c6c8ceec9cfcf0c2c80fc732cee35"
+    },
+    {
+      "page": "monitoring.html",
+      "sha256": "f8804288b1e876c7886d7c609bf9d5953d6189be1e4a8d2758f0c1c46df24e8f"
+    },
+    {
+      "page": "monitoring-ps.html",
+      "sha256": "d8b85438e9c858d75d7fb634238ea4000965360931c560474fb2f158db034ce9"
+    },
+    {
+      "page": "monitoring-stats.html",
+      "sha256": "2b997f3027a09bc48193445905bd97506ff71a9f6020b5ea7339e13b9e41f0f1"
+    },
+    {
+      "page": "monitoring-locks.html",
+      "sha256": "59e3950245221cb09b05c7f37f06e1b694a1cfb5cf3de3dba2cced8f4ec44a39"
+    },
+    {
+      "page": "progress-reporting.html",
+      "sha256": "ffe2bbec4653ca20a2dbcf39e1e5087a5a453b6e370a71d8520d2c72786a35b8"
+    },
+    {
+      "page": "dynamic-trace.html",
+      "sha256": "da38f6759bfc7383101b2eb9429bf6a5c253906dfc0ab2623ebdb453595bb66a"
+    },
+    {
+      "page": "diskusage.html",
+      "sha256": "6fa02f3b3b9ac6666c5c628805a6d6a1fc8a6d88c071110b6cb2765ba2536669"
+    },
+    {
+      "page": "wal.html",
+      "sha256": "ddc8b31fcff36ec1e0536d2692e759b142e66ce2d94fc0f5b241fca1cadc1048"
+    },
+    {
+      "page": "wal-reliability.html",
+      "sha256": "651d0ce4e05051e40619e547b6a60dde5ecf40185bb36d7ec578462085af6068"
+    },
+    {
+      "page": "checksums.html",
+      "sha256": "62cedc6c8dfe0953732aa334089341b6b138926f6ff7b790d31c57934d73f8af"
+    },
+    {
+      "page": "wal-intro.html",
+      "sha256": "844ffd9f07ff07c6ba57fba094bf7349f21a124aaf8b08080becc5f60086475a"
+    },
+    {
+      "page": "wal-async-commit.html",
+      "sha256": "3e91c0c7ee227746fa08615adc2ff475fe92d9cca0f988ec64dd76c557c3ad20"
+    },
+    {
+      "page": "wal-configuration.html",
+      "sha256": "48957258ed8152f41bf4c705e139bcca6971fc0de259995e61226f9eff37fefc"
+    },
+    {
+      "page": "wal-internals.html",
+      "sha256": "b543b0e41b174dea701794626e92ed43f551df86c9dd9ea2a71aa11da6da0114"
+    },
+    {
+      "page": "sql-commands.html",
+      "sha256": "e4644f780a7fd590bda3876c08cce2820d9e0aa4bb59672abebc87105308732c"
+    },
+    {
+      "page": "sql-abort.html",
+      "sha256": "018c0b10bfa84e4894011294e036f9d79deea561e614346ad8de36c2e762fcd2"
+    },
+    {
+      "page": "sql-alteraggregate.html",
+      "sha256": "865189d86ea7a46acc4c0379bef3d9cdef42898cd962c04b1dce0a2cefa6f002"
+    },
+    {
+      "page": "sql-altercollation.html",
+      "sha256": "c3dc51349dfae0cf641a25f24f2f74844583fd92ff72de0f68ee8a4cf1a3fa30"
+    },
+    {
+      "page": "sql-alterconversion.html",
+      "sha256": "218878959e90ba6c0767d6bd036a5958849aa2a7b98c0a20a7e44699626277da"
+    },
+    {
+      "page": "sql-alterdatabase.html",
+      "sha256": "433fb2ff220007f24182a3b2c041b8793c27e8e9d0b0f66cfc0183e9acd1f481"
+    },
+    {
+      "page": "sql-alterdefaultprivileges.html",
+      "sha256": "e456b03a3b578d7e525edb2f5389accc939194d29bc09f76e8a309360c8606f3"
+    },
+    {
+      "page": "sql-alterdomain.html",
+      "sha256": "f7a893a058bfb4b6c9c2379528de236146aad7cdccbddae7e52b8a1c0a81c33b"
+    },
+    {
+      "page": "sql-altereventtrigger.html",
+      "sha256": "83d5fffc28fca8d22132b642d7c33030285f7ef548d8db5d9376f80c696467bc"
+    },
+    {
+      "page": "sql-alterextension.html",
+      "sha256": "66f274124193d38e8e97221e73de6aed142a162f6ac2c3544d909652d525f5c4"
+    },
+    {
+      "page": "sql-alterforeigndatawrapper.html",
+      "sha256": "4f356f43bd8ed1c42f8efaaa4a975f6277db7340aeed164b24855170ec751a5f"
+    },
+    {
+      "page": "sql-alterforeigntable.html",
+      "sha256": "636ac3dbae936b7e0d7c887896ebf4fcc004b52ba969ad73fdaf2a84e7697b0e"
+    },
+    {
+      "page": "sql-alterfunction.html",
+      "sha256": "b22a234f0cedb4846f94599819b3a249cd2b77df178ec65c0abdaedcb2394d2e"
+    },
+    {
+      "page": "sql-altergroup.html",
+      "sha256": "f442699d7e138f9eac4e937e5a565a8ba36b7754af8277efd0d043489178ce28"
+    },
+    {
+      "page": "sql-alterindex.html",
+      "sha256": "a19567b3aeca6f33fa8c5d1fb5085878d298682830e5763249ebacdc346dab3b"
+    },
+    {
+      "page": "sql-alterlanguage.html",
+      "sha256": "ee16474820c6cdd6df617144902853717ec0227a457a1a65f2f3119ed970568c"
+    },
+    {
+      "page": "sql-alterlargeobject.html",
+      "sha256": "44b11dca07d5751fdc0f3c56256abec7decc011ab78b089124cc1e46971adfab"
+    },
+    {
+      "page": "sql-altermaterializedview.html",
+      "sha256": "75309383f18b2635b3125c79e017dc642fe8e5bbedafd0819bc0b099936b74f7"
+    },
+    {
+      "page": "sql-alteroperator.html",
+      "sha256": "18764c1e3ffcb92f0d5c1d3829307871f328bc5df0d5b97e239042564b712905"
+    },
+    {
+      "page": "sql-alteropclass.html",
+      "sha256": "6f536104cf5c095ce2dac1eda6cab435220277b22a285b4d282c551858b3b510"
+    },
+    {
+      "page": "sql-alteropfamily.html",
+      "sha256": "f854ec4e5c0dde24abe5c2ad590874bd1b45152e30cbfa9f000056de55416a99"
+    },
+    {
+      "page": "sql-alterpolicy.html",
+      "sha256": "a6333cb6f61511044468e2c31ef111ab2abc65fcf398011df2877f392bc1fea1"
+    },
+    {
+      "page": "sql-alterprocedure.html",
+      "sha256": "2babfc8f85574a254a03e269848759ccb59d33521c2517e8d873c3c84ea74f6a"
+    },
+    {
+      "page": "sql-alterpublication.html",
+      "sha256": "4e7511d816425b0a5caad5ff52d74d76acc17b29789292d379c45690aa7143ba"
+    },
+    {
+      "page": "sql-alterrole.html",
+      "sha256": "49f970edbff795da732454205a9b8792e1f5adf7311dd5b443af7b4f06ef30bb"
+    },
+    {
+      "page": "sql-alterroutine.html",
+      "sha256": "4d5dd1f5c35375d8b47ad9ae1009da48f661df519b2fb60ed03e7d2365eec0c7"
+    },
+    {
+      "page": "sql-alterrule.html",
+      "sha256": "49a4a7d8626c9ede38f0b23a49575c307db77ca771b98113ad19fcc890346ec1"
+    },
+    {
+      "page": "sql-alterschema.html",
+      "sha256": "a105c6bae704fce97544e51eb9d0d79ca7a63aa979ff8236bc2a28efca05a2ff"
+    },
+    {
+      "page": "sql-altersequence.html",
+      "sha256": "a2bad50f794fc25181013e05a565f6589db5edd97f618ee0f2b957462978cdc4"
+    },
+    {
+      "page": "sql-alterserver.html",
+      "sha256": "85de0ed85643741e647dc0b39e746320980af4f60a04496986194eeec2bbe394"
+    },
+    {
+      "page": "sql-alterstatistics.html",
+      "sha256": "c8882044a043e2c501bfe41717b4bdc3dd2d98531007d9f164239c267d4487db"
+    },
+    {
+      "page": "sql-altersubscription.html",
+      "sha256": "6fc9c89bb7f3523920d3617482433cc25ee674e2801bedee52f0b9201a6f5c34"
+    },
+    {
+      "page": "sql-altersystem.html",
+      "sha256": "9fb5de8d1631a1b5ca3fb6587df9ae69c0ab463a14b61d71b0e96ae89d33106f"
+    },
+    {
+      "page": "sql-altertable.html",
+      "sha256": "fa03eaa63f9b065d4b6da143f08415837380a6851670390cc857913d5fd9e155"
+    },
+    {
+      "page": "sql-altertablespace.html",
+      "sha256": "1cda7b0caf8bd1080fe849776a7ebb8a6d267b01d400b20d03082b379c278ac1"
+    },
+    {
+      "page": "sql-altertsconfig.html",
+      "sha256": "f0bf97a878400a662270ba92deba13eb2dff7c3c2012e4bfe298591420a535ab"
+    },
+    {
+      "page": "sql-altertsdictionary.html",
+      "sha256": "da020cbd70d89952b253021d8ccb07a70c81c13f6164866bc051649176181d58"
+    },
+    {
+      "page": "sql-altertsparser.html",
+      "sha256": "dcc53d489dead4ad1f796633a7907f036f7edc523ee1f39b3c4c89e32745159e"
+    },
+    {
+      "page": "sql-altertstemplate.html",
+      "sha256": "e1d3951e6ef5693e66be97f18a0ce22a707e4cc7fcd0afe50338a0da22b1c606"
+    },
+    {
+      "page": "sql-altertrigger.html",
+      "sha256": "b6237cd19f3844b19c2984e113c9fb534d2fa68c54061e3027efe7099222967f"
+    },
+    {
+      "page": "sql-altertype.html",
+      "sha256": "dd5caf1da0e2c57e23167613b95248579a24555ff9c3e5d06ec509cb53ca3d40"
+    },
+    {
+      "page": "sql-alteruser.html",
+      "sha256": "554af64ff6bba939838ffe75654cc32944e07d0bbde3615d6d487112f38b140f"
+    },
+    {
+      "page": "sql-alterusermapping.html",
+      "sha256": "8fabdb8531a426e435e68df91b5046ee395a3196d9fceea7f2ced7697160fd42"
+    },
+    {
+      "page": "sql-alterview.html",
+      "sha256": "5a6c6f9060a253fdc37613af03cfb1c4fd69c24ad3d1dc02c6b868620d91d9a1"
+    },
+    {
+      "page": "sql-analyze.html",
+      "sha256": "2f492fd86e46a59ebf5c32e4d0b4ba8e29743b3a1e5dff7bd65a0d9b02aec8b8"
+    },
+    {
+      "page": "sql-begin.html",
+      "sha256": "a1a7cbb2c5164359a1fafa6b951eb9c584cab3477b9c74d5cb864afaf643c0e1"
+    },
+    {
+      "page": "sql-call.html",
+      "sha256": "a20c545ce720bc207e69f2805492a9ad58f36bf0ccc86dec51aa99a7c5311c80"
+    },
+    {
+      "page": "sql-checkpoint.html",
+      "sha256": "51bfbec01764b3aa9c0804545bc7e97f95b1f2fb8748f309fedd46091fd9fa80"
+    },
+    {
+      "page": "sql-close.html",
+      "sha256": "f8c52fb88cb899bc3e5c2035119f418c65f8b2eb8ae05dea4395d2be807a761d"
+    },
+    {
+      "page": "sql-cluster.html",
+      "sha256": "ccdd4788e5ac6988a8335f72d9c1b6b5548d245006e0c3fadf06555f18acef59"
+    },
+    {
+      "page": "sql-comment.html",
+      "sha256": "efbbd59f159946d604324fce71d1eec6c1e4914fb7ffbf3dfd3ed65318ef6952"
+    },
+    {
+      "page": "sql-commit.html",
+      "sha256": "8e8d12f1b73ba3cbb717584e9cf27cd9220934329ae799cd3b449b802fbd5ec8"
+    },
+    {
+      "page": "sql-commit-prepared.html",
+      "sha256": "8a7079c1099d8f7d966e09f47140423f4863115153439257e97c5f686a023335"
+    },
+    {
+      "page": "sql-copy.html",
+      "sha256": "2512efdb9e6d590a8c38148f1fab4c55cbf5b54f347363a9e31dda9ee83fe1b3"
+    },
+    {
+      "page": "sql-create-access-method.html",
+      "sha256": "134d97ef322c53907012e5a2df550943fbb23b3fa2b9ee9289411dab25f7f795"
+    },
+    {
+      "page": "sql-createaggregate.html",
+      "sha256": "ddff83417b4649fd4d2f8157b17037b6d1db083d5f0167c0ea768cdd69e84134"
+    },
+    {
+      "page": "sql-createcast.html",
+      "sha256": "279593db3a7e930371d825c5a705a88df267be6f01d131f246b60001b9a9cc54"
+    },
+    {
+      "page": "sql-createcollation.html",
+      "sha256": "3d2123c5267ff476bfe500f2fc53fecaf19406bb57fbf4302f7ec6f0de95b6f1"
+    },
+    {
+      "page": "sql-createconversion.html",
+      "sha256": "f67b991d356a36b1f3b867c5b69b058fd647a84e96c9de275409ba17cefbd50c"
+    },
+    {
+      "page": "sql-createdatabase.html",
+      "sha256": "2360609566d4799b2a51e341f4eb2c5821fcbcb26e273d532e221b29656e68d5"
+    },
+    {
+      "page": "sql-createdomain.html",
+      "sha256": "8f915ffdaf72f729ea02a0f4c4ab7987af1191465cbca7718b83ec4f6304c552"
+    },
+    {
+      "page": "sql-createeventtrigger.html",
+      "sha256": "e7dfa0cfd842a8e871db116ce72557556b2fc49eb53ad6dd71cb8c90b4067430"
+    },
+    {
+      "page": "sql-createextension.html",
+      "sha256": "7ab25225c3d91b505ddc6ea1195c2f7ba0f591a05f1c9ebea66fabf84ea46e38"
+    },
+    {
+      "page": "sql-createforeigndatawrapper.html",
+      "sha256": "a9d00ff13d038e3fc7a287642e9f0371cc344b19a50947e7e890cd3c6f53babb"
+    },
+    {
+      "page": "sql-createforeigntable.html",
+      "sha256": "a2fa95f09587dad29f2fd763e4fd4861ae33a082db1f6aecb039fc91e50a1dbe"
+    },
+    {
+      "page": "sql-createfunction.html",
+      "sha256": "fc495353d9ca7619837a80b1a1b6bd4dbd13e2e47002efd1c5898ecc31ce7457"
+    },
+    {
+      "page": "sql-creategroup.html",
+      "sha256": "c064bc2ad5ba9bb5829e0b331dff046f853e59dcf7f46d5c3345e1f256cc7dbe"
+    },
+    {
+      "page": "sql-createindex.html",
+      "sha256": "6c8e4a613c1907e948dc4f53edcd65cf98059377118c3eddce1534fafd831a76"
+    },
+    {
+      "page": "sql-createlanguage.html",
+      "sha256": "55a369d8c9c9d487209b9090b52123ad3adbf278ea9e27a5c6da385e18c403be"
+    },
+    {
+      "page": "sql-creatematerializedview.html",
+      "sha256": "cb1c5d0772652d38a5e94cfd6c1a8510e6b2b6f18b53ddd2025b7ffad1aa549c"
+    },
+    {
+      "page": "sql-createoperator.html",
+      "sha256": "3d5abc0cba3f5e0925ffa5043f68859e3383a5f39e8e679d4cdb920e0c222722"
+    },
+    {
+      "page": "sql-createopclass.html",
+      "sha256": "a0621e8a230f88d0cca55a9d3ccd0594c945651b3a8f56a37f41b0c9d299b03f"
+    },
+    {
+      "page": "sql-createopfamily.html",
+      "sha256": "0a8aeeba79d5760e062d185309e3ed191914e9740a99646e2b0890de776ac350"
+    },
+    {
+      "page": "sql-createpolicy.html",
+      "sha256": "b8116cd266ec2dc184d534bcbc91bb4d312c81ef5d80fcd6d9e2f07b89cb955d"
+    },
+    {
+      "page": "sql-createprocedure.html",
+      "sha256": "e2290ed7d9372adfd5d01956f661b135e0d5002dcf2cfc5731feb20d2e1c09b1"
+    },
+    {
+      "page": "sql-createpublication.html",
+      "sha256": "e6c25b893e94e04b1f13a7721117ac15ad46e95de138a84ec27b360cbb4db741"
+    },
+    {
+      "page": "sql-createrole.html",
+      "sha256": "df03e3aecb3deb243b7dab37d8b4d414e25e567abf22a9bce0f6cd6322013220"
+    },
+    {
+      "page": "sql-createrule.html",
+      "sha256": "9d7f9408a86b42d3b68fee004e36df7527186d564922a248c57dd0d1b12a394e"
+    },
+    {
+      "page": "sql-createschema.html",
+      "sha256": "65d74a5e150e99b0a86d0d330b9ee9a0404ee1291a8a52cf21e2b8c78ebe6100"
+    },
+    {
+      "page": "sql-createsequence.html",
+      "sha256": "7801c40255c64b8ff73a077e0c25259c8a920e64193d4e4395a697686fca558f"
+    },
+    {
+      "page": "sql-createserver.html",
+      "sha256": "62f6026322e8c70b4ead1d7bdf1eae76049d85d2d852aedf55224866c6b16a31"
+    },
+    {
+      "page": "sql-createstatistics.html",
+      "sha256": "8ff2da3d54ba7a2e17ab147316cef36c8df4836780a6ca61c59b594823e70a98"
+    },
+    {
+      "page": "sql-createsubscription.html",
+      "sha256": "98256cac83c73d41182ef0a502cba27d30ae68d01a6e90fc2f0e85a1bafebfb5"
+    },
+    {
+      "page": "sql-createtable.html",
+      "sha256": "06401be1c99d56e2996fa7874f3fd353baa6d8c73558756c74526372bcd030c5"
+    },
+    {
+      "page": "sql-createtableas.html",
+      "sha256": "0e7d2bf2666f2075171cfde525b1ab2712b982bde9f10905151aba81e8bac31f"
+    },
+    {
+      "page": "sql-createtablespace.html",
+      "sha256": "a128a0852c4b7c8d1ba7174a1ef35c3c79bd53ddbec27d4ebd35ea314f771107"
+    },
+    {
+      "page": "sql-createtsconfig.html",
+      "sha256": "d0ea457d05892a79a72731d0db59c144f44d5c022bcfab0c877293f260686da6"
+    },
+    {
+      "page": "sql-createtsdictionary.html",
+      "sha256": "d679c42444bfe567a7af7c6ed088906f529d27847aa5a51fc2523fd28aa16afc"
+    },
+    {
+      "page": "sql-createtsparser.html",
+      "sha256": "04261eb44aa5becc603540cd13c4d36ed06a6cd750e097f1ebfc2ddbc92a6476"
+    },
+    {
+      "page": "sql-createtstemplate.html",
+      "sha256": "61fe06c446d1cb7e9cc415b8275fd154e7e41308d0d76c6fce9ec03efe1d73d5"
+    },
+    {
+      "page": "sql-createtransform.html",
+      "sha256": "84717ac942b32e3071600bfe6a894c00a5fab648b89efa06936c45c6b9146f7d"
+    },
+    {
+      "page": "sql-createtrigger.html",
+      "sha256": "40430fb6759c4747c6d2e5f792a98043d56867b785d3027a0abad2bc7c2246bd"
+    },
+    {
+      "page": "sql-createtype.html",
+      "sha256": "082acfd825cf07671caa67752dd02dc6358df26e98a10aac508cd2d0c5e6ed19"
+    },
+    {
+      "page": "sql-createuser.html",
+      "sha256": "a01df8763b8e45fca7b768dbfa9b5dc4ac222f90c68100239e29cc5799b66577"
+    },
+    {
+      "page": "sql-createusermapping.html",
+      "sha256": "bcd7b42c25d2bf7e09c49a0aa53b8bccebd6c8d1c2e074cc24220ae4fb403a15"
+    },
+    {
+      "page": "sql-createview.html",
+      "sha256": "14dea78ceed3e10bbd49697dfd21a6a6081ca252e664da8c99c7d9dc5f0d9c12"
+    },
+    {
+      "page": "sql-deallocate.html",
+      "sha256": "5829bec157b61c0abfac871d9b5c75dbbe7fd83c86d66e2666f691aaa74aa8a7"
+    },
+    {
+      "page": "sql-declare.html",
+      "sha256": "a9314a0068b4c09e3c1cfced0ed447db2f9dcb9b9d751fec26a019cdc77fe12a"
+    },
+    {
+      "page": "sql-delete.html",
+      "sha256": "c9e419899a859eff9f259403b2d52a9604c8c621fa2f153949e3feec327ee6db"
+    },
+    {
+      "page": "sql-discard.html",
+      "sha256": "8aeca7df2a7eac3afd90428d6b0ea622ec1503ac503ef459ffb03b9a9af48a20"
+    },
+    {
+      "page": "sql-do.html",
+      "sha256": "5571aae719e6adb60b37d62774db964ef5824701393d5df9cba4888837cb49b4"
+    },
+    {
+      "page": "sql-drop-access-method.html",
+      "sha256": "c9323736e30ad1e4395128b8bb46bcc0b4f16398ab3ca965d725077026ef697d"
+    },
+    {
+      "page": "sql-dropaggregate.html",
+      "sha256": "d3ccc8da3a5f56aecdb5d0de8b7ce6f19e8798f00b141ea6ba57e3c94b026307"
+    },
+    {
+      "page": "sql-dropcast.html",
+      "sha256": "c1dc1d2e660d4ae72e35357ea1e7d9fd51ffd269e0bdf71b8b9111a0e0fe7f68"
+    },
+    {
+      "page": "sql-dropcollation.html",
+      "sha256": "e174d7075811d2140021c22c1129bb9097995e72da8578b44fbc93e6b8ca773b"
+    },
+    {
+      "page": "sql-dropconversion.html",
+      "sha256": "7c5caa5febf7710dc5b775cf7ae75d444ed92ce758986462b9de888a119a2db5"
+    },
+    {
+      "page": "sql-dropdatabase.html",
+      "sha256": "994fea679461a00b8e029447f383aaa9a4574fe99673089ab21baedbf0656e2e"
+    },
+    {
+      "page": "sql-dropdomain.html",
+      "sha256": "c947b98802f0a8fe2f5152823af399ffd5c6ba119ebcdbfbfa4176f647ec0bbd"
+    },
+    {
+      "page": "sql-dropeventtrigger.html",
+      "sha256": "e8bd7ef2cf857974a9d20421a8ba63e6f3175e539895a95a7a6cc86a049dea38"
+    },
+    {
+      "page": "sql-dropextension.html",
+      "sha256": "630f1d254e8254db9bc2752186b365372b9d38bdcec3b17a709666c1306834a6"
+    },
+    {
+      "page": "sql-dropforeigndatawrapper.html",
+      "sha256": "e1fc7c4114e34f3e28ad3d93e8057726d995b976ff30ca4de812c2ce462763c0"
+    },
+    {
+      "page": "sql-dropforeigntable.html",
+      "sha256": "d93b73172d0c31050a4134bafb40595863c2aae5d6eb0cb094c8eb276a2b728e"
+    },
+    {
+      "page": "sql-dropfunction.html",
+      "sha256": "1aa27aaaffaf692e619c6b135b6e148d1d7fd925eb99ea01f16fb6fb40cc6849"
+    },
+    {
+      "page": "sql-dropgroup.html",
+      "sha256": "4f2b23f7839525f549ff00225194e74c4bcac63e729c9cf3ff42c4d11852ec72"
+    },
+    {
+      "page": "sql-dropindex.html",
+      "sha256": "448debc50328b8c69170bee0e853a2cc6b54be299573fb33b9ede6fb56a684ae"
+    },
+    {
+      "page": "sql-droplanguage.html",
+      "sha256": "5474c2484decfcbfc14e3aaeead8c4682bfa0493e2d10f673a07384b2b16e42f"
+    },
+    {
+      "page": "sql-dropmaterializedview.html",
+      "sha256": "e9a24534d5376963997975e4f1f77b29f3874cfe15450af971b399b4a29bef5e"
+    },
+    {
+      "page": "sql-dropoperator.html",
+      "sha256": "ac0b57bf5d0a09ea8dafc17aa34ff42d05851d903ac2e1bfd1a065b3aad302fe"
+    },
+    {
+      "page": "sql-dropopclass.html",
+      "sha256": "98301df676250f8faf0d172cb076bdaed72ea1c86f650e1384cf010011ecc6ca"
+    },
+    {
+      "page": "sql-dropopfamily.html",
+      "sha256": "70884f37c1d9bb7da06d93960810ccf077ee3fcbccad653a825a7cbec3bc6876"
+    },
+    {
+      "page": "sql-drop-owned.html",
+      "sha256": "0b0898000330a67da6c78276afe110bb5c3ca1aaf5257ff26e08c2424b123f47"
+    },
+    {
+      "page": "sql-droppolicy.html",
+      "sha256": "dd77cdf0ef157e47d61f4fccaf376b71550d10a41240949fafd366869f08999f"
+    },
+    {
+      "page": "sql-dropprocedure.html",
+      "sha256": "9429cc1dd1eaa0e139bc9a5861582c6eadde3d0e3f9b4071f35b4b1ca6cdf77b"
+    },
+    {
+      "page": "sql-droppublication.html",
+      "sha256": "3110d9df4d45dc931947243545ac28864850b0ccd64a21011e70006e838100a1"
+    },
+    {
+      "page": "sql-droprole.html",
+      "sha256": "0e1dcd561653e26ffb45dc88ba7e7895f1daf437dd297fbdbf48d3ac8c398c96"
+    },
+    {
+      "page": "sql-droproutine.html",
+      "sha256": "dbc989b9faec100d57a5c46e0f0eb8a23cad67b1301cca436176133cccd21497"
+    },
+    {
+      "page": "sql-droprule.html",
+      "sha256": "f14fe408346c7ab7e2bac1bc7b47e3814a73db278847cd0876b50cddb7fade13"
+    },
+    {
+      "page": "sql-dropschema.html",
+      "sha256": "19881a908f496b5b7872ba5da8f13929ff7eff4e6245b3c8f5830504e2f8c4dd"
+    },
+    {
+      "page": "sql-dropsequence.html",
+      "sha256": "e79fcc56fdfa9fe431557a9d3fa7e766111d320e5e29dd75c16256ca5cd36a08"
+    },
+    {
+      "page": "sql-dropserver.html",
+      "sha256": "6d03b37e3f30a7402875d6e6f2e04f23aa80cbc06d7a5cb9cf809509c097dcd0"
+    },
+    {
+      "page": "sql-dropstatistics.html",
+      "sha256": "129d62f606fe3367c5354c0af6dd48a09ad451cc5b9dde8616b53bf01f0e7356"
+    },
+    {
+      "page": "sql-dropsubscription.html",
+      "sha256": "dfe76182d94ce9e10e337d99084a3400874dab48fe523568a2631a95405cd996"
+    },
+    {
+      "page": "sql-droptable.html",
+      "sha256": "322a328515f6fa7387fbf3a65bd202c4fd93675bc1487f3e12d4d9301e24e4fb"
+    },
+    {
+      "page": "sql-droptablespace.html",
+      "sha256": "131d54560792fd51b8f3d47dcaf123cdc1725d8a69e7d390e386d3c272ac725d"
+    },
+    {
+      "page": "sql-droptsconfig.html",
+      "sha256": "9f3d10bf5e61f3ba5858e76071551c8eb5d5f449d77b22b789982c1554419e3d"
+    },
+    {
+      "page": "sql-droptsdictionary.html",
+      "sha256": "76e80590aebb9eecf0232da419245bef44cd6c6a445e2e584bb53fe7639f0005"
+    },
+    {
+      "page": "sql-droptsparser.html",
+      "sha256": "027ee66068357e4c29cdc892db355d476e5d9dd0d9ee4fd77bfdc66694a2727a"
+    },
+    {
+      "page": "sql-droptstemplate.html",
+      "sha256": "875ea1364f77a1a69a9e537ae6e074be3f9a5533adb81b9369cb4e2d81d81655"
+    },
+    {
+      "page": "sql-droptransform.html",
+      "sha256": "52b1fb5f9d37fa88a08f7eef21cd7d703cf6e522a4b8d653ed13c0a9ed5583ab"
+    },
+    {
+      "page": "sql-droptrigger.html",
+      "sha256": "6689afb5ff35c4c6cde9de4d081f0dd348a78c4de0a560a14db346aef13978aa"
+    },
+    {
+      "page": "sql-droptype.html",
+      "sha256": "0ce6fa6ee58b52a1e6453961c3ddd734e203cd8e19af6685ad289ffa34c1b77a"
+    },
+    {
+      "page": "sql-dropuser.html",
+      "sha256": "181f7214c86e39fe91bfdfba97a4a0744d93daf06d57f0a7aef5b13f4ba1ddc1"
+    },
+    {
+      "page": "sql-dropusermapping.html",
+      "sha256": "00843ff110197d0621feabc8f730baa65f6256ac813969212f0fc23e0a82f78d"
+    },
+    {
+      "page": "sql-dropview.html",
+      "sha256": "b2be7674cfe8536c25a59b5f6b08524691363404856065addfacbf74ebf2e487"
+    },
+    {
+      "page": "sql-end.html",
+      "sha256": "af510a62ea8bf3e71af263caeab8026899b6e342bcd2e9e1aba872193507c7b0"
+    },
+    {
+      "page": "sql-execute.html",
+      "sha256": "d5fcf5027fd281e2e758efba0c58a0653f1ccdb94287a80aa22c49256238b35a"
+    },
+    {
+      "page": "sql-explain.html",
+      "sha256": "4bf8cea349d40463faa98a829566cf06d204bf168ff5ec2405c659e3235ab9da"
+    },
+    {
+      "page": "sql-fetch.html",
+      "sha256": "c7349b123308eefad68458f0b73e41c402db0754f31316adb9472db7b78bda70"
+    },
+    {
+      "page": "sql-grant.html",
+      "sha256": "c40680c39127cc38b350a63aa2382997cc21a2177ca8ed444cd3991a2b49f79a"
+    },
+    {
+      "page": "sql-importforeignschema.html",
+      "sha256": "f035ed4ae4a3e7ae8f2fc91cb01686b0b30d56812a2f51dbd376014eaee13cf1"
+    },
+    {
+      "page": "sql-insert.html",
+      "sha256": "11a132e04eee1ec6c15d15905a2a4c459981a47a9d87c673052befd0ab94ab94"
+    },
+    {
+      "page": "sql-listen.html",
+      "sha256": "e3c84558c7dbe3357d16d5bcf941f4f365ab8deaa405a1cbe7028667e57fc83a"
+    },
+    {
+      "page": "sql-load.html",
+      "sha256": "81468e296fd9ccaf07d2fb33e77e2154541f0af7e5971046fd6459de5d843fa1"
+    },
+    {
+      "page": "sql-lock.html",
+      "sha256": "89366f3f7dd186e3968553539c94af84a81400ad20c4e4da54f064cb2a054ac9"
+    },
+    {
+      "page": "sql-merge.html",
+      "sha256": "54cce2b734ba59ef140d6ac00da18f02f2b54866e5055b8558d927fe295d4435"
+    },
+    {
+      "page": "sql-move.html",
+      "sha256": "28b5d7133b7296de2e431621c9be226f13755e4fed405e371f73331d38b8ae4c"
+    },
+    {
+      "page": "sql-notify.html",
+      "sha256": "f3c00ecf22c8b5116279dde52dd44f6e1b27be975fe149ae25b41257661bc335"
+    },
+    {
+      "page": "sql-prepare.html",
+      "sha256": "6334e5ed4a15335f10a36550233e086f9a8ed35314fc425015f87171e5cd5217"
+    },
+    {
+      "page": "sql-prepare-transaction.html",
+      "sha256": "61558a06f1f0ebdf57baaca441a5625d3c5053d635cea22cdcc72ff79e07726a"
+    },
+    {
+      "page": "sql-reassign-owned.html",
+      "sha256": "9a5e0a062e6c8874eb00080a4e9f1e11014a1b472b0fe01c87df9edef8f7dfab"
+    },
+    {
+      "page": "sql-refreshmaterializedview.html",
+      "sha256": "a707cadd7a55712e381cad9504f06eaa98af15cf384f3eaf82b24bb533fd387e"
+    },
+    {
+      "page": "sql-reindex.html",
+      "sha256": "dd99696a44f1e2f803dd8ab550e81fc800998562814635f44c4a50a6ba47815b"
+    },
+    {
+      "page": "sql-release-savepoint.html",
+      "sha256": "9324a0761e3af309c0cc7c6cc63942ec4a6329724379e3944c6aef2c89f6e183"
+    },
+    {
+      "page": "sql-reset.html",
+      "sha256": "18357fe678068e64143c7601df81868f5716724dbf5eff5c40d8632c16aef459"
+    },
+    {
+      "page": "sql-revoke.html",
+      "sha256": "f7fefd49c58cc951d2d63783167dd75eacd2b6be6fe0cb2b76e905d14dd57a1e"
+    },
+    {
+      "page": "sql-rollback.html",
+      "sha256": "db73212d11673c2747748c739628a892f4959a49b85706f1ea14bc194bbf657c"
+    },
+    {
+      "page": "sql-rollback-prepared.html",
+      "sha256": "0f309ac287c886cc33589f0c3aafe768f0f647e4760485e0cedb8f2cca6c6a09"
+    },
+    {
+      "page": "sql-rollback-to.html",
+      "sha256": "9e2828fec4f975c0039acab24bf4b754d52495ee12a10d166ec8932a1b133401"
+    },
+    {
+      "page": "sql-savepoint.html",
+      "sha256": "ab339f6a981ccd8456258f1ad33be22eed41217b26d8e85abd34cfc3031f514a"
+    },
+    {
+      "page": "sql-security-label.html",
+      "sha256": "dac7e6b2954c4aea7eba11b6e87fee0c32817edcc564372e2b00dbdfa2f86ab0"
+    },
+    {
+      "page": "sql-select.html",
+      "sha256": "c13191488d39c9687dbe12cd26899d67e30c3e60c968e63a5a3fe85c1e4665d3"
+    },
+    {
+      "page": "sql-selectinto.html",
+      "sha256": "230d08b7dac83815aa953edfccd09c09a6b7e36cc082729bced22d2234f0609b"
+    },
+    {
+      "page": "sql-set.html",
+      "sha256": "583a1d00e6d677614611f17f87be6a61c3931c9c17062fd5a208b9c26fa576a7"
+    },
+    {
+      "page": "sql-set-constraints.html",
+      "sha256": "171e7ce806bfe4d78f26729c823b03ff8821ecd7b1a5ce6782d52a5be9ab1286"
+    },
+    {
+      "page": "sql-set-role.html",
+      "sha256": "92993980dd39da5b6739faf91111c0fd8833dc0980fd365b6bfe78e49fee003e"
+    },
+    {
+      "page": "sql-set-session-authorization.html",
+      "sha256": "4d7efbdc09a7629fd3a325bbb56ea2eb6d37cbc88f60f70e7e1877d25e4ca25a"
+    },
+    {
+      "page": "sql-set-transaction.html",
+      "sha256": "e27d9d50febe59a15549136ff0bf3ef998af951a584b8a8917143df224c9c9c7"
+    },
+    {
+      "page": "sql-show.html",
+      "sha256": "a4e4b817bcca37a757c1980bf3c9abf75ffebd47fae42cc75a3349b22376720b"
+    },
+    {
+      "page": "sql-start-transaction.html",
+      "sha256": "b0c3a14f7a5a0adcafc33d6c8a8a9a2bb63bc102167dfd15212caeb28c6c6b6b"
+    },
+    {
+      "page": "sql-truncate.html",
+      "sha256": "307719c7cc0eea730d4db156cf572f4e135906077d55a39770b0b214012ab3bd"
+    },
+    {
+      "page": "sql-unlisten.html",
+      "sha256": "1621194350d07efeb3e112454952b85227bac7e9da99afaba1f79a13641a4a2c"
+    },
+    {
+      "page": "sql-update.html",
+      "sha256": "4e2cadca758ca7e49a1bd42ef34bb940c987ef832711dd1ad89c56460e2d2d03"
+    },
+    {
+      "page": "sql-vacuum.html",
+      "sha256": "65eefc6ab7fa646b1ab7f61ccdfa9a54163c4a14092a4ff9b4afd924a5b00e43"
+    },
+    {
+      "page": "sql-values.html",
+      "sha256": "2c26758d3d40d9f6e9c0a3d440f8953255b182de40377f9ecd7e2de89e9cd0c9"
+    }
+  ]
+}

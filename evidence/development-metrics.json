@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "kind": "public-development-metrics",
+  "basis": "Development data only. No held-out item, question, answer, label or result is included. Correctness and citation support are judgments by Claude Sonnet 5.5, AI-reviewed; independent human validation is incomplete.",
+  "provenance": "Each value is copied without rounding from a committed result file in the private repository, named by its path and Git blob ID.",
+  "corpus": {
+    "source": {
+      "path": "results/ingest/summary-2026-10-18T06-30-30-219Z.json",
+      "gitBlob": "2eed17e6df82e048b1bd0a7aaf7c9ffccaf6c928"
+    },
+    "manifestPages": 393,
+    "pagesWithChunks": 392,
+    "chunks": 2500,
+    "embeddingSpace": "voyage-4/1024"
+  },
+  "retrieval": {
+    "source": {
+      "path": "eval/results/2026-11-11T19-15-58-011Z-cached-retrieval-dev.json",
+      "gitBlob": "7e80f00eedbbc5d6da4d4aff9a4a181214418f9f"
+    },
+    "subset": "dev",
+    "includesTest": false,
+    "embeddings": "cached",
+    "providerCalls": {
+      "generation": 0,
+      "tokenCount": 0,
+      "embedding": 0
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "k": 8,
+      "items": 60,
+      "recallAtK": 0.808888888888889,
+      "hitAtK": 0.85,
+      "mrr": 0.6074007936507936
+    },
+    "vectorOnly": {
+      "mode": "vector",
+      "k": 8,
+      "items": 60,
+      "recallAtK": 0.948888888888889,
+      "hitAtK": 0.9833333333333333,
+      "mrr": 0.7872222222222224
+    }
+  },
+  "gate": {
+    "baseline": {
+      "source": {
+        "path": "eval/baseline.json",
+        "gitBlob": "e76fd247439f50a3d54167b5fa84e97a8de6a5dc"
+      },
+      "items": 30,
+      "correctness": 1,
+      "citationSupport": 0.9962121212121212,
+      "validationFailureRate": 0
+    },
+    "positiveControl": {
+      "source": {
+        "path": "eval/results/2026-12-02T21-00-13-736Z-vector-only-smoke.json",
+        "gitBlob": "4cd73b6c092e9d86b9808e6fc9da9974e214ce94"
+      },
+      "decisionSource": {
+        "path": "results/trials/2026-12-02-m5-control-pr.json",
+        "gitBlob": "68324df4678f35896ce74e40283c0a365cda45d0"
+      },
+      "subset": "smoke",
+      "includesTest": false,
+      "items": 30,
+      "missing": 0,
+      "unjudged": 0,
+      "correctness": 0.26515151515151514,
+      "citationSupport": 0.882051282051282,
+      "validationFailureRate": 0,
+      "servedForgedIds": 0,
+      "gate": "fail",
+      "frozenRule": "detected",
+      "failingQualityRows": ["correctness", "citationSupport"],
+      "otherFailingRows": ["retrievalP95Ms"]
+    },
+    "cleanDemonstration": {
+      "source": {
+        "path": "results/trials/2026-12-19-m5-answer-units-4-clean-result.json",
+        "gitBlob": "cd6d49544d9976e90514a1b91c63135aa056775a"
+      },
+      "decisionSource": {
+        "path": "results/trials/2026-12-19-m5-answer-units-4-clean-gate.md",
+        "gitBlob": "f9db103162c29813a114bb022faa2a6e4caee1af"
+      },
+      "subset": "smoke",
+      "includesTest": false,
+      "items": 30,
+      "missing": 0,
+      "unjudged": 0,
+      "correctness": 0.9090909090909091,
+      "citationSupport": 1,
+      "validationFailureRate": 0.06666666666666667,
+      "servedForgedIds": 0,
+      "gate": "fail",
+      "frozenRule": "fail",
+      "failingRows": ["correctness", "validationFailureRate"]
+    }
+  }
+}

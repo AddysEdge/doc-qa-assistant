@@ -1,0 +1,13 @@
+# Prettier already skips everything in .gitignore.
+package-lock.json
+
+# Kept byte-for-byte as fetched or generated.
+tests/fixtures/
+corpus/manifest.json
+results/
+eval/labels/
+
+# Written by eval:select and eval:gate baseline, and bound by hash to their evidence: kept
+# byte-for-byte. CI verifies both with `npm run eval:gate -- preflight` instead.
+eval/selection.json
+eval/baseline.json

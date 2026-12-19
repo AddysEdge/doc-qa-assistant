@@ -1,0 +1,66 @@
+# The deployed demo on one Linux instance (SPEC §7): app + Postgres/pgvector + Caddy.
+# Variables come from deploy/.env (see .env.example); app secrets from deploy/app.env (mode 600).
+#   docker compose up -d                       start or update everything
+#   docker compose run --rm tools npm run db:migrate
+# Only Caddy publishes ports. The database and the app are reachable inside this network only.
+name: docqa
+
+services:
+  db:
+    image: pgvector/pgvector:0.8.7-pg18-trixie
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: docqa
+      POSTGRES_DB: docqa
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in deploy/.env}
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docqa -d docqa"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  app:
+    image: ${APP_IMAGE:?set APP_IMAGE in deploy/.env}
+    restart: unless-stopped
+    env_file: app.env
+    environment:
+      DATABASE_URL: postgres://docqa:${POSTGRES_PASSWORD}@db:5432/docqa
+    depends_on:
+      db:
+        condition: service_healthy
+    expose:
+      - "3000"
+
+  caddy:
+    image: caddy:2.11.7
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?set SITE_ADDRESS in deploy/.env}
+    ports:
+      - "${HTTP_PORT:-80}:80"
+      - "${HTTPS_PORT:-443}:443"
+      - "${HTTPS_PORT:-443}:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data # certificates: keep it, or Let's Encrypt rate limits can bite
+      - caddy_config:/config
+    depends_on:
+      - app
+
+  # One-off jobs with the repo's scripts; never started by `up`.
+  tools:
+    image: ${TOOLS_IMAGE:?set TOOLS_IMAGE in deploy/.env}
+    profiles: ["tools"]
+    env_file: app.env
+    environment:
+      DATABASE_URL: postgres://docqa:${POSTGRES_PASSWORD}@db:5432/docqa
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  caddy_data:
+  caddy_config:
