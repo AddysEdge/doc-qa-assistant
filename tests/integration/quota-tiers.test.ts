@@ -83,7 +83,7 @@ describe("the recorded limits", () => {
       perDay: 20,
       perMinute: 5,
       tier: "free",
-      project: "gen-lang-client-0698522577",
+      project: "the maintainer's AI Studio project",
       checkedOn: "2026-10-18",
     });
   });

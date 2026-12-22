@@ -1,8 +1,13 @@
 # PostgreSQL documentation Q&A
 
 A TypeScript and Next.js app that answers questions about PostgreSQL 18 using cited documentation.
-It retrieves passages with pgvector, validates every sentence's source references on the server,
-and streams the validated answer or a refusal over Server-Sent Events (SSE).
+A language model asked directly can sound right and be wrong, with nothing to check. This app
+answers only from the PostgreSQL 18 manual, names the passage behind every sentence, and refuses
+when it can't.
+
+It retrieves passages with pgvector, has the model answer from them, and validates every
+sentence's source references on the server before showing anything. Progress and the retrieved
+sources arrive first over Server-Sent Events (SSE), then the validated answer or a refusal.
 
 **Stack:** TypeScript · Next.js 16 · PostgreSQL 18 with pgvector · Voyage `voyage-4` embeddings ·
 Claude Haiku 5.5 for answers · Claude Sonnet 5.5 as the evaluation judge · Vitest · Docker
@@ -12,17 +17,25 @@ Compose with Caddy · GitHub Actions
 
 - **Citations are enforced, not requested.** The model answers in structured sentence units that
   name their sources. The server checks every cited ID against the passages it offered and
-  substitutes a refusal when a check fails, so unvalidated text never reaches the browser.
+  substitutes a refusal when a check fails, so unvalidated text never reaches the browser. The
+  check is structural: it shows which passage a sentence points to, not that the sentence is right.
 - **Retrieval compared on development data.** On 60 answerable development questions, recall@8
   rose from 80.9% with hybrid retrieval to 94.9% with vector-only search. A selection rule fixed
-  before the experiments then chose vector-only.
+  before the experiments then chose vector-only. This measures retrieval, not answer accuracy.
 - **An evaluation harness with a CI quality gate.** An AI judge scores correctness and citation
   support. The gate compares a smoke run with a committed baseline using noise-aware allowances,
   and it blocked a deliberately degraded change.
-- **Spending is bounded in the database.** A Postgres ledger reserves each call's estimated cost
-  before dispatch, settles reported usage, and stops new calls on an overrun.
-- **Tested and packaged.** Unit and integration tests run with fake providers and no API keys.
-  A Compose stack behind Caddy passed a local deployment rehearsal.
+- **Spending is reserved before each call.** A Postgres ledger locks the budget row, reserves a
+  call's estimated cost before dispatch, settles reported usage, and stops new calls on an
+  overrun. It limits what the app starts, not what a provider bills.
+- **Two reliability bugs found in review, fixed and pinned by tests.** Concurrent questions could
+  deadlock the database connection pool, and the request size limit trusted the client's
+  `Content-Length`. The regression tests fail on the original code.
+  [What went wrong](docs/ARCHITECTURE.md#two-corrected-bugs)
+- **Tested, packaged and deployed once.** 747 unit tests and 273 integration tests against real
+  PostgreSQL run with fake providers and no API keys. The Compose stack ran on AWS EC2 with
+  trusted HTTPS, its database recovery was verified, and it was then torn down.
+  [Deployment](docs/DEPLOYMENT.md)
 
 ## Results on development data
 
@@ -43,30 +56,35 @@ Performance at scale is unmeasured.
 ## Project status
 
 - **Done:** the cited answer pipeline, the evaluation harness, the spending ledger, CI checks, and
-  deployment assets that passed a local rehearsal.
-- **Incomplete:** the CI quality-gate milestone (M5). The gate detected the positive control, but
-  M5 also requires a passing clean demonstration, and the clean demonstration failed.
-- **Pending:** AWS deployment and live HTTPS. Nothing is hosted.
+  a temporary AWS deployment with trusted HTTPS, a verified database recovery and a full teardown.
+  Nothing is hosted now.
+- **Paused:** the CI quality-gate milestone (M5). The gate detected the positive control, but
+  M5 also requires a passing clean demonstration, and the clean demonstration failed. M5 isn't
+  accepted.
+- **Incomplete:** independent human validation of the AI judge's scores.
+- **Deferred:** agentic retrieval (M7).
 
 ## Request path
 
 1. **Retrieve evidence.** A pinned PostgreSQL corpus is chunked and indexed in Postgres. The
-   deployment template uses Voyage `voyage-4`, pgvector HNSW cosine search, and up to eight
-   passages. Hybrid retrieval is available for comparison and combines vector and full-text
-   rankings using reciprocal rank fusion.
+   selected configuration embeds the question with Voyage `voyage-4`, takes 40 candidates from
+   pgvector's HNSW cosine search, and keeps the best eight passages. Hybrid retrieval is
+   available for comparison and combines vector and full-text rankings using reciprocal rank
+   fusion.
    [Corpus manifest](corpus/manifest.json) · [Retrieval](src/lib/retrieval/search.ts) · [Deployment settings](deploy/app.env.example)
 2. **Generate a structured answer.** Claude Haiku 5.5 receives the passages as data. The
    `answer-units-1` protocol asks for sentence units with explicit source IDs, or an
    evidence-based refusal. [Protocol](src/lib/answer/protocol.ts)
 3. **Validate before delivery.** The server buffers the result and checks each rendered sentence
    against the source IDs offered to the model. Malformed or uncited output becomes a refusal.
-   The SSE path can send progress and sources while the answer is still buffered.
+   SSE carries progress and sources while the answer is still buffered; the model's own tokens
+   are never streamed.
    [Answer pipeline](src/lib/answer/answer.ts) · [SSE events](src/lib/api/events.ts)
 4. **Account for calls.** A Postgres ledger reserves estimated spend before dispatch, settles
    reported usage, and stops new calls on an overrun. The answer-model reservation includes a
    margin and can differ from billed usage. [Ledger](src/lib/cost/ledger.ts) · [Spend guard](src/lib/cost/spend-guard.ts)
 
-[Architecture, evaluation and deployment design](docs/ARCHITECTURE.md)
+[Architecture and evaluation design](docs/ARCHITECTURE.md) · [Deployment](docs/DEPLOYMENT.md)
 
 ## Run the checks locally
 
@@ -76,6 +94,7 @@ or corpus download is needed: the tests use fake providers and fixture passages.
 ```sh
 npm ci
 npm run lint
+npm run format:check
 npm run typecheck
 npm run test:unit
 npm run db:up        # Postgres with pgvector on host port 5433
@@ -91,11 +110,45 @@ TEST_DATABASE_URL=postgres://docqa:docqa@127.0.0.1:5433/docqa_test npm run test:
 
 In PowerShell, set `$env:TEST_DATABASE_URL` first, then run `npm run test:integration`.
 
-Answering live questions needs Voyage and Anthropic API keys in `.env` (see
-[`.env.example`](.env.example)), the pinned corpus (`npm run corpus:fetch`), and ledger rows
-created with `npm run budget -- create`. `npm run ingest` previews the paid embedding run; a real
-run needs `--yes`, a cost cap and a ledger row. Every provider call costs money and goes through
-the spend guard.
+## Ask it a question
+
+This part needs Voyage and Anthropic API keys, and its calls cost money. Every call goes through
+the spend guard, and nothing is sent until you create a ledger row for it.
+
+1. Copy [`.env.example`](.env.example) to `.env` and set `VOYAGE_API_KEY` and
+   `ANTHROPIC_API_KEY`. Set `RETRIEVAL_MODE=vector` and `ANSWER_MAX_TOKENS=4000` to match the
+   [deployed settings](deploy/app.env.example); the template's local defaults differ.
+2. Start the database and download the pinned pages. If postgresql.org has changed a page since
+   it was pinned, the download reports the difference and stops.
+
+   ```sh
+   npm run db:up
+   npm run db:migrate
+   npm run corpus:fetch
+   ```
+
+3. Preview the embedding run, which prints its estimated cost. Then choose the caps yourself: the
+   amounts below are examples. A Voyage account without a payment method also needs
+   `--reduced-rate-limits`.
+
+   ```sh
+   npm run ingest
+   npm run budget -- create --name embeddings --cap-usd 0.20
+   npm run ingest -- --yes --max-usd 0.20 --budget embeddings
+   npm run budget -- create --name demo --cap-usd 1.00
+   ```
+
+4. Check that it's ready, then open <http://localhost:3000>.
+
+   ```sh
+   npm run health
+   npm run dev
+   ```
+
+Three questions show the main paths: "What index type does CREATE INDEX use by default?" is
+factual, "How do I build an index without blocking writes to the table?" asks for a procedure,
+and "What port does Redis listen on by default?" is outside the manual, so it should be refused.
+Select a citation to read the passage behind it.
 
 ## What this snapshot contains
 
@@ -109,6 +162,7 @@ This repository is a curated public snapshot of a private project.
 | `src/lib/eval`, `scripts/`                                  | The evaluation harness, AI judge, CI gate comparison and command-line tools                           |
 | `tests/`                                                    | Unit and integration tests with fake providers and PostgreSQL documentation fixtures                  |
 | `db/`, `deploy/`, `Dockerfile`                              | Migrations, the Compose stack behind Caddy, backup and restore scripts, and the app and tools images  |
+| `docs/`                                                     | The architecture and deployment notes                                                                 |
 | `evidence/`                                                 | The aggregate development metrics above, with their private sources                                   |
 
 Not included: the evaluation dataset, labels, AI-review material, per-item results and run

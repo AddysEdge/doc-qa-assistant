@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # One-time setup of a fresh Ubuntu 24.04 LTS instance (run with sudo): Docker Engine with the
 # Compose plugin from Docker's apt repository, and a 2 GB swap file against memory spikes
-# (SPEC §7). Not yet run on a real instance: check each step's output the first time.
+# (SPEC §7). Check each step's output the first time.
 set -euo pipefail
 
 # Docker's official repository (docs.docker.com/engine/install/ubuntu).

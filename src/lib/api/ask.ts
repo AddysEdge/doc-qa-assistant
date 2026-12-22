@@ -59,17 +59,47 @@ const reject = (status: number, code: string, message: string): Rejection => ({
   message,
 });
 
+const BODY_TOO_LARGE = reject(413, "body_too_large", "Request body is too large");
+
+/**
+ * The body as text, or null as soon as it passes MAX_BODY_BYTES. It counts the bytes that arrive,
+ * so a missing or understated Content-Length can't get a larger body buffered.
+ */
+async function readBodyText(request: Request): Promise<string | null> {
+  if (!request.body) return "";
+  const reader = request.body.getReader();
+  const decoder = new TextDecoder();
+  let bytes = 0;
+  let text = "";
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) return text + decoder.decode();
+      bytes += value.byteLength;
+      if (bytes > MAX_BODY_BYTES) {
+        // Not awaited: cancelling can wait on the sender, and the rejection mustn't.
+        reader.cancel().catch(() => {});
+        return null;
+      }
+      text += decoder.decode(value, { stream: true });
+    }
+  } finally {
+    reader.releaseLock();
+  }
+}
+
 /** Reads and checks the request body. Returns the question or why it was rejected. */
 async function readQuestion(request: Request): Promise<string | Rejection> {
   if (!(request.headers.get("content-type") ?? "").includes("application/json")) {
     return reject(415, "unsupported_media_type", 'Send JSON: {"question": "..."}');
   }
-  if (Number(request.headers.get("content-length") ?? 0) > MAX_BODY_BYTES) {
-    return reject(413, "body_too_large", "Request body is too large");
-  }
+  // A declared size over the limit is refused before anything is read.
+  if (Number(request.headers.get("content-length") ?? 0) > MAX_BODY_BYTES) return BODY_TOO_LARGE;
   let body: unknown;
   try {
-    body = await request.json();
+    const text = await readBodyText(request);
+    if (text === null) return BODY_TOO_LARGE;
+    body = JSON.parse(text);
   } catch {
     return reject(400, "invalid_json", 'Body must be JSON: {"question": "..."}');
   }
