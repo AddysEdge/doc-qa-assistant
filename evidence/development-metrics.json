@@ -2,7 +2,7 @@
   "schema": 1,
   "kind": "public-development-metrics",
   "basis": "Development data only. No held-out item, question, answer, label or result is included. Correctness and citation support are judgments by Claude Sonnet 5.5, AI-reviewed; independent human validation is incomplete.",
-  "provenance": "Each value is copied without rounding from a committed result file in the private repository, named by its path and Git blob ID.",
+  "provenance": "Each value is copied without rounding from a committed result file in the private repository, named by its path and Git blob ID. The count under agenticRetrieval was made from its source file instead.",
   "corpus": {
     "source": {
       "path": "results/ingest/summary-2026-10-18T06-30-30-219Z.json",
@@ -42,6 +42,21 @@
       "hitAtK": 0.9833333333333333,
       "mrr": 0.7872222222222224
     }
+  },
+  "agenticRetrieval": {
+    "source": {
+      "path": "eval/results/2026-11-11T19-15-58-011Z-cached-retrieval-dev.json",
+      "gitBlob": "7e80f00eedbbc5d6da4d4aff9a4a181214418f9f"
+    },
+    "basis": "How many questions the vector-only search left room to improve. Agentic retrieval itself was not measured.",
+    "subset": "dev",
+    "includesTest": false,
+    "mode": "vector",
+    "k": 8,
+    "items": 60,
+    "itemsBelowFullRecall": 5,
+    "comparisonRun": false,
+    "adopted": false
   },
   "gate": {
     "baseline": {

@@ -330,7 +330,7 @@ export async function budgetedChatCall(
   return { result, countedInputTokens, reservation, countMs, generationMs: performance.now() - t };
 }
 
-const isPassThrough = (err: unknown) =>
+export const isPassThrough = (err: unknown) =>
   err instanceof ProviderError ||
   err instanceof BudgetExceededError ||
   err instanceof SpendGuardStoppedError ||

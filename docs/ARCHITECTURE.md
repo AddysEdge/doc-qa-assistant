@@ -93,11 +93,44 @@ the design:
 - **Gate comparison.** A smoke run is compared with a committed baseline on correctness,
   citation support, forged-ID rate, validation-failure rate, answer and retrieval p95 latency,
   and cost per query. Each row allows whichever is larger: a fixed allowance or a multiple of the
-  baseline's run-to-run standard deviation. A run with a different dataset, judge or execution
-  identity fails as incomparable; it never passes. [Gate](../src/lib/eval/gate.ts) · [Run identity](../src/lib/eval/identity.ts)
+  baseline's run-to-run standard deviation. A run that can't be compared fails: one with another
+  dataset, judge, verdict parser or named configuration, with items missing or unjudged, or with
+  no recorded execution identity. A changed pipeline, such as a new prompt or model, can be
+  compared: the gate lists what changed and measures it like any other run.
+  [Gate](../src/lib/eval/gate.ts) · [Run identity](../src/lib/eval/identity.ts)
+- **Known limit of the forged-ID count.** The gate also fails a run if a served answer contains the
+  ID of a passage that wasn't offered. The count includes an ID inside code, as in `a[S9]`, where
+  it isn't a citation. That error can withhold a pass but never grant one, and both gate runs in
+  the [published metrics](../evidence/development-metrics.json) counted none.
+  [Tests](../tests/unit/served-forged-ids.test.ts)
 - **Paid-run controls.** A paid gate run is authorized for one commit and stage, with call
   ceilings, a credit floor and a ledger reservation, and settles from a receipt. The hosted
   workflow that runs it stays private. [Authorization and receipts](../src/lib/eval/gate-run.ts)
+
+## Agentic retrieval experiment (not adopted)
+
+[`src/experimental/agentic`](../src/experimental/agentic/agent.ts) holds the prototype from
+milestone M7. Nothing in the app imports it and no setting turns it on. It has run only offline,
+with fake providers and synthetic passages.
+
+- **How it works.** After the usual search, Claude Haiku 5.5 either finishes or asks for one or two
+  more searches through its only tool, `search_docs`. The first search's best four passages always
+  stay, and each later search can add two. The answer then goes through the app's own prompt,
+  citation check and refusals.
+- **Limits.** Code enforces them, whatever the model replies: three searches, two decisions, a
+  ceiling on each kind of provider call, and eight final passages. An unknown tool or a malformed
+  reply ends the searching. [Limits](../src/experimental/agentic/search-docs.ts) · [Call ceilings](../src/experimental/agentic/ceilings.ts)
+- **Decision.** The specification keeps agentic retrieval only if an evaluation shows a gain. The
+  success criteria proposed for a paid comparison, set before this check, include a sign test at
+  p < 0.05, which needs at least six improved questions. In the recorded development baseline,
+  vector-only search already finds every expected source for 55 of the 60 answerable questions.
+  Against that baseline at most five could improve, so the comparison couldn't have met those
+  criteria. It was declined, its script isn't published, and the prototype stays out of the app.
+  [Criteria](../src/experimental/agentic/comparison.ts) · [Source of the count](../evidence/development-metrics.json)
+- **What this doesn't show.** The conclusion holds only for that recorded baseline and those
+  proposed criteria. Other questions, another baseline or other criteria could give a different
+  one, and none of this is evidence that agentic retrieval brings no gain. Its effect on real
+  retrieval, answers, latency and cost is unmeasured.
 
 ## Deployment design
 
@@ -120,5 +153,5 @@ was checked there and how to run the stack.
 ## Design documents cited in code
 
 Code comments cite the private specification (`SPEC §n`) and milestone plans (`M4-PLAN`,
-`M5-CONTROL`, `M5-CANDIDATE`), and the decoder tests label cases with private review numbers
-(`T4` to `T14`). This page summarizes the parts the public code needs.
+`M5-CONTROL`, `M5-CANDIDATE`), and the decoder and forged-ID tests label cases with private review
+numbers (`T4` to `T14`). This page summarizes the parts the public code needs.
