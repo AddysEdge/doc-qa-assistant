@@ -32,10 +32,10 @@ Compose with Caddy · GitHub Actions
   deadlock the database connection pool, and the request size limit trusted the client's
   `Content-Length`. The regression tests fail on the original code.
   [What went wrong](docs/ARCHITECTURE.md#two-corrected-bugs)
-- **Tested, packaged and deployed once.** 747 unit tests and 273 integration tests against real
-  PostgreSQL run with fake providers and no API keys. The Compose stack ran on AWS EC2 with
-  trusted HTTPS, its database recovery was verified, and it was then torn down.
-  [Deployment](docs/DEPLOYMENT.md)
+- **Tested, packaged and deployed once.** 859 unit tests and 273 integration tests against real
+  PostgreSQL run with fake providers and no API keys. Of the unit tests, 98 cover an experiment
+  that the app doesn't use. The Compose stack ran on AWS EC2 with trusted HTTPS, its database
+  recovery was verified, and it was then torn down. [Deployment](docs/DEPLOYMENT.md)
 
 ## Results on development data
 
@@ -62,7 +62,12 @@ Performance at scale is unmeasured.
   M5 also requires a passing clean demonstration, and the clean demonstration failed. M5 isn't
   accepted.
 - **Incomplete:** independent human validation of the AI judge's scores.
-- **Deferred:** agentic retrieval (M7).
+- **Not adopted:** agentic retrieval (M7). A bounded prototype is kept as an
+  [experiment that the app doesn't use](docs/ARCHITECTURE.md#agentic-retrieval-experiment-not-adopted).
+  It has run only offline, with fake providers. A paid comparison with the current search was
+  declined, because against the recorded development baseline it couldn't meet the success
+  criteria proposed for it. That conclusion covers only that baseline and those criteria, and any
+  real effect is unmeasured.
 
 ## Request path
 
@@ -160,16 +165,18 @@ This repository is a curated public snapshot of a private project.
 | `src/lib/ingest`, `retrieval`, `answer`, `citations`, `llm` | Chunking, hybrid and vector retrieval, the answer protocols, citation validation and provider clients |
 | `src/lib/cost`                                              | The spend guard, Postgres ledger, list prices and request quotas                                      |
 | `src/lib/eval`, `scripts/`                                  | The evaluation harness, AI judge, CI gate comparison and command-line tools                           |
+| `src/experimental`                                          | The agentic retrieval prototype, which the app doesn't use                                            |
 | `tests/`                                                    | Unit and integration tests with fake providers and PostgreSQL documentation fixtures                  |
 | `db/`, `deploy/`, `Dockerfile`                              | Migrations, the Compose stack behind Caddy, backup and restore scripts, and the app and tools images  |
 | `docs/`                                                     | The architecture and deployment notes                                                                 |
 | `evidence/`                                                 | The aggregate development metrics above, with their private sources                                   |
 
 Not included: the evaluation dataset, labels, AI-review material, per-item results and run
-records, held-out results, the paid hosted-gate workflow and its stage scripts, internal design
-and operations documents, and the tests that read those private files. The evaluation commands
-need that private data to run. Code comments cite the private design documents (`SPEC`,
-`M4-PLAN`, `M5-*`), which [the architecture notes](docs/ARCHITECTURE.md) summarize.
+records, held-out results, the paid hosted-gate workflow and its stage scripts, the script for
+the declined agentic retrieval comparison, internal design and operations documents, and the
+tests that need those private files. The evaluation commands need that private data to run. Code
+comments cite the private design documents (`SPEC`, `M4-PLAN`, `M5-*`), which
+[the architecture notes](docs/ARCHITECTURE.md) summarize.
 
 ## License
 
