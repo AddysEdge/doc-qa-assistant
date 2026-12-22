@@ -35,7 +35,7 @@ export interface QuotaGroup {
   limits: VerifiedLimits | null;
 }
 
-const PROJECT = "gen-lang-client-0698522577";
+const PROJECT = "the maintainer's AI Studio project"; // its ID is left out of the public copy
 
 // Observed in M3: every generateContent attempt counted toward the daily limit, 503s and timeouts
 // included, while countTokens calls didn't (AI Studio showed 5 after run 1's 5 attempts and 3
