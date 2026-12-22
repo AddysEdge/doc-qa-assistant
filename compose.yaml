@@ -1,4 +1,4 @@
-# Local development database only. Deployment gets its own config in Milestone 6.
+# Local development database only. Deployment has its own: deploy/compose.yaml.
 services:
   db:
     # Exact tag: pgvector 0.8.7 on PostgreSQL 18 (Debian trixie). Bump it deliberately.
