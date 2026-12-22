@@ -1,5 +1,5 @@
 import { countTokens } from "gpt-tokenizer/encoding/o200k_base";
-import type { ClientBase } from "pg";
+import type { ClientBase, Pool } from "pg";
 import { costUsd, type ModelPricing } from "../cost/pricing";
 import { callWithBudget, type Budget } from "../cost/spend-guard";
 import type { Embedder } from "../llm/embedder";
@@ -74,7 +74,11 @@ export class CorpusNotReadyError extends Error {
 }
 
 /** Throws if the corpus is empty, or was embedded with a different model or size. */
-async function assertSameEmbeddingSpace(client: ClientBase, embedder: Embedder, corpus: string) {
+async function assertSameEmbeddingSpace(
+  client: ClientBase | Pool,
+  embedder: Embedder,
+  corpus: string,
+) {
   const { rows } = await client.query<{ model: string; dims: number }>(
     `SELECT DISTINCT embedding_model AS model, embedding_dims AS dims FROM chunks WHERE corpus = $1`,
     [corpus],
@@ -91,10 +95,12 @@ async function assertSameEmbeddingSpace(client: ClientBase, embedder: Embedder, 
 
 /**
  * Vector search and full-text search, fused with reciprocal rank fusion. `mode` can turn either
- * method off; "fts" makes no embedding call at all.
+ * method off; "fts" makes no embedding call at all. The reads are independent statements, so
+ * `client` can be a pool, which holds no connection during the embedding call or the budget's
+ * own transactions.
  */
 export async function hybridSearch(
-  client: ClientBase,
+  client: ClientBase | Pool,
   embedder: Embedder,
   pricing: ModelPricing,
   budget: Budget,

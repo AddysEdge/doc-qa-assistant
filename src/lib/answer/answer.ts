@@ -1,4 +1,4 @@
-import type { ClientBase } from "pg";
+import type { ClientBase, Pool } from "pg";
 import { checkCitations, type CitationCheck } from "../citations/validate";
 import { chatCostUsd, costUsd, type ModelPricing } from "../cost/pricing";
 import {
@@ -132,7 +132,13 @@ export interface StructuredRecord {
 }
 
 export interface AnswerDeps {
-  client: ClientBase;
+  /**
+   * Runs retrieval's reads. Where requests run concurrently, pass the pool itself: each read then
+   * borrows a connection and returns it. A connection checked out for the whole call is still held
+   * while the budget and the quota wait for their own from the same pool, so enough calls at once
+   * take every connection and none of them can finish.
+   */
+  client: ClientBase | Pool;
   embedder: Embedder;
   embedPricing: ModelPricing;
   chat: ChatModel;

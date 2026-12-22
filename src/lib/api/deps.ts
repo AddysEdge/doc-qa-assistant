@@ -48,12 +48,11 @@ export function getAskDeps(): AskDeps {
     deadlineMs: config.timeoutMs + 30_000,
     async run(question, { signal, onProgress, onSpend }) {
       const meter = meterBudget(stackBudgets([new SpendGuard(config.requestCapUsd), ledger]));
-      const client = await pool.connect();
       try {
         return await answerQuestion(
           question,
           {
-            client,
+            client: pool, // never one connection for the whole request: see AnswerDeps.client
             embedder,
             embedPricing: pricingFor(config.embedModel),
             chat,
@@ -66,7 +65,6 @@ export function getAskDeps(): AskDeps {
           { signal, onProgress },
         );
       } finally {
-        client.release();
         onSpend?.({ countedUsd: meter.countedUsd(), calls: meter.calls });
       }
     },
