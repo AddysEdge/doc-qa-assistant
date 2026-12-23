@@ -1,4 +1,6 @@
-# PostgreSQL documentation Q&A
+# Doc-QA Assistant
+
+[![CI](https://github.com/AddysEdge/doc-qa-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/AddysEdge/doc-qa-assistant/actions/workflows/ci.yml)
 
 A TypeScript and Next.js app that answers questions about PostgreSQL 18 using cited documentation.
 A language model asked directly can sound right and be wrong, with nothing to check. This app
